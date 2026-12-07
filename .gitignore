@@ -1,0 +1,11 @@
+/work/
+/bench/arc/
+/bench/local-runs/
+__pycache__/
+*.gguf
+*.gguf.*
+*.dll
+*.exe
+*.spv
+*.key
+.env*

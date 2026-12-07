@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=allenai%2Fai2_arc&config=ARC-Challenge&split=validation&offset=0&length=100",
+    "file": "rows-0.json",
+    "sha256": "6228ee5260675bbff54c28902a4656ddf19824375739790b060853a260e4dd25"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=allenai%2Fai2_arc&config=ARC-Challenge&split=validation&offset=100&length=100",
+    "file": "rows-100.json",
+    "sha256": "ffece170b1fb7f81bc0e7981d03dac7521c4b14c32ac7499911e855094dc92d0"
+  },
+  {
+    "url": "https://datasets-server.huggingface.co/rows?dataset=allenai%2Fai2_arc&config=ARC-Challenge&split=validation&offset=200&length=100",
+    "file": "rows-200.json",
+    "sha256": "05f3f0f6ed31b0d0f024ad6fb17a4da3eb4839c0646e84a829fdbdb6223e2868"
+  }
+]

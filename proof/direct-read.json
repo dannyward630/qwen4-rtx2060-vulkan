@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "tested": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      32,
+      1
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      36,
+      1
+    ]
+  ],
+  "log": "direct-read.log",
+  "sha256": {
+    "ggml-base.dll": "e3dc504f6a7651fbcf43b5abb6faa5f1f8655e360d4ccc129878beb389ccf58f",
+    "ggml-vulkan.dll": "fdc457d9bdcef6600c637d9174f6f07f1a1d93fba9e77a878e282f8679d1e8cc",
+    "llama.dll": "ac3b19cc9b2b798896579f05e6d12e5c857536163082a48e00dfe3e208da23cb",
+    "check-native-state.exe": "a744de3560c54c8c5589dd4d565a76fd051669a20f11c65783e5616e6ac4d348"
+  }
+}

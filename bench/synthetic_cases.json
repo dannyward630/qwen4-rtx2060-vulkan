@@ -1,0 +1,10 @@
+[
+  {"question":"A function reverses a list and then drops its first element. Applied to [2, 5, 7, 11], which list does it return?", "choices":["[2, 5, 7]", "[7, 5, 2]", "[11, 7, 5]", "[11, 5, 2]"], "answer":"B"},
+  {"question":"A job runs every 12 minutes. Another runs every 18 minutes. They just ran together. How many minutes until they next run together?", "choices":["30", "54", "6", "36"], "answer":"D"},
+  {"question":"A row in a table has city Reno, count 9, status pending. A query filters status = 'complete' and count > 5. What happens to this row?", "choices":["It is excluded", "It is kept", "Its count is changed to 5", "Its status becomes complete"], "answer":"A"},
+  {"question":"The program starts with total = 1. For each x in [2,3,4], it updates total = total * x + 1. What is the final total?", "choices":["30", "17", "41", "33"], "answer":"C"},
+  {"question":"An archive has 60 documents. Forty are tagged public, ten are tagged draft, and five have both tags. How many have neither tag?", "choices":["5", "10", "15", "20"], "answer":"C"},
+  {"question":"Tara was scheduled after Quinn and before Nia. Luis was before Quinn. Who was scheduled second?", "choices":["Nia", "Tara", "Luis", "Quinn"], "answer":"D"},
+  {"question":"In JSON, which representation stores age as a number and enabled as a boolean?", "choices":["{\"age\":\"31\",\"enabled\":true}", "{\"age\":31,\"enabled\":true}", "{\"age\":31,\"enabled\":\"true\"}", "{age:31,enabled:true}"], "answer":"B"},
+  {"question":"A 120-mile trip consists of 60 miles at 30 mph, then 60 miles at 60 mph. What is the average speed for the trip?", "choices":["40 mph", "45 mph", "50 mph", "55 mph"], "answer":"A"}
+]

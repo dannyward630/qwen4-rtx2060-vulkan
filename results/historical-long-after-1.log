@@ -1,0 +1,1184 @@
+Only allowlisted server events. The original timestamps are relative to server start.
+0.01.975.490 n_expert_used         = 8
+0.04.247.527 offloaded 42/42 layers to GPU
+0.04.247.544 Vulkan0 model buffer size =  8552.75 MiB
+0.15.642.523 Qwen4 lab: FP16 recurrent delta state
+- Qwen4 lab: batched greedy output graph
+0.16.412.639 Vulkan0 compute buffer size =   149.79 MiB
+0.16.813.686 initializing, n_slots = 32, n_ctx_slot = 4096, kv_unified = 'false'
+0.17.230.387 slot=0 task=0 cached n_tokens = 0, memory_seq_rm [0, end)
+0.17.319.505 Vulkan0 compute buffer size =   149.79 MiB
+0.18.504.666 slot=0 task=0 cached n_tokens = 882, memory_seq_rm [882, end)
+0.18.628.654 slot=0 task=0 cached n_tokens = 946, memory_seq_rm [946, end)
+- Qwen4 lab: recurrent FP16 state written directly by Vulkan
+- Qwen4 lab: recurrent FP16 state read directly by Vulkan
+- Qwen4 lab: reused immutable greedy mask inputs
+0.19.386.878 slot=0 task=0 prompt eval time =    1566.04 ms /   950 tokens (    1.65 ms per token,   606.62 tokens per second)
+0.19.386.888 slot=0 task=0 eval time =     590.40 ms /    24 tokens (   25.67 ms per token,    38.96 tokens per second)
+0.19.386.974 slot=0 task=0 stop processing: n_tokens = 973, truncated = 0
+0.19.398.596 slot=0 task=28 cached n_tokens = 0, memory_seq_rm [0, end)
+0.19.399.456 slot=1 task=27 cached n_tokens = 0, memory_seq_rm [0, end)
+0.19.493.193 Vulkan0 compute buffer size =   149.79 MiB
+0.22.951.790 slot=0 task=28 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.22.982.834 slot=1 task=27 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.23.003.824 slot=2 task=30 cached n_tokens = 0, memory_seq_rm [0, end)
+0.23.004.045 slot=3 task=31 cached n_tokens = 0, memory_seq_rm [0, end)
+0.23.004.212 slot=4 task=32 cached n_tokens = 0, memory_seq_rm [0, end)
+0.23.096.311 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=20
+- Qwen4 lab: wide expert matvec batch=33
+- Qwen4 lab: wide expert matvec batch=24
+0.29.227.588 slot=0 task=28 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.29.307.180 slot=1 task=27 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.29.323.361 slot=2 task=30 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.29.339.890 slot=3 task=31 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.29.356.136 slot=4 task=32 cached n_tokens = 1272, memory_seq_rm [1272, end)
+0.29.356.173 slot=5 task=33 cached n_tokens = 0, memory_seq_rm [0, end)
+0.29.356.350 slot=6 task=34 cached n_tokens = 0, memory_seq_rm [0, end)
+0.29.356.518 slot=7 task=35 cached n_tokens = 0, memory_seq_rm [0, end)
+- Qwen4 lab: wide expert matvec batch=32
+- Qwen4 lab: grouped greedy GPU readback
+- Qwen4 lab: grouped greedy GPU readback
+0.35.349.570 slot=0 task=28 prompt eval time =   15956.07 ms /  1416 tokens (   11.27 ms per token,    88.74 tokens per second)
+0.35.349.583 slot=0 task=28 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.35.349.809 slot=0 task=28 stop processing: n_tokens = 1416, truncated = 0
+0.35.349.884 slot=1 task=27 prompt eval time =   15950.17 ms /  1416 tokens (   11.26 ms per token,    88.78 tokens per second)
+0.35.349.890 slot=1 task=27 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.35.350.067 slot=1 task=27 stop processing: n_tokens = 1416, truncated = 0
+0.35.350.139 slot=2 task=30 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.35.368.262 slot=3 task=31 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.35.387.160 slot=4 task=32 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.35.406.444 slot=5 task=33 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.35.425.976 slot=6 task=34 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.35.444.034 slot=7 task=35 cached n_tokens = 1188, memory_seq_rm [1188, end)
+0.35.444.080 slot=8 task=36 cached n_tokens = 0, memory_seq_rm [0, end)
+0.35.444.326 slot=9 task=37 cached n_tokens = 0, memory_seq_rm [0, end)
+0.35.444.509 slot=10 task=38 cached n_tokens = 0, memory_seq_rm [0, end)
+0.35.535.246 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=36
+- Qwen4 lab: wide expert matvec batch=40
+0.41.484.918 slot=2 task=30 prompt eval time =   18480.77 ms /  1416 tokens (   13.05 ms per token,    76.62 tokens per second)
+0.41.484.932 slot=2 task=30 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.41.485.350 slot=2 task=30 stop processing: n_tokens = 1416, truncated = 0
+0.41.485.540 slot=3 task=31 prompt eval time =   18481.19 ms /  1416 tokens (   13.05 ms per token,    76.62 tokens per second)
+0.41.485.637 slot=3 task=31 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.41.486.126 slot=3 task=31 stop processing: n_tokens = 1416, truncated = 0
+0.41.486.313 slot=4 task=32 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.41.504.763 slot=5 task=33 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.41.523.208 slot=6 task=34 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.41.547.035 slot=7 task=35 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.41.566.055 slot=8 task=36 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.41.584.162 slot=9 task=37 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.41.601.839 slot=10 task=38 cached n_tokens = 1040, memory_seq_rm [1040, end)
+0.41.601.904 slot=11 task=39 cached n_tokens = 0, memory_seq_rm [0, end)
+0.41.602.084 slot=12 task=40 cached n_tokens = 0, memory_seq_rm [0, end)
+0.41.602.308 slot=13 task=41 cached n_tokens = 0, memory_seq_rm [0, end)
+0.41.703.478 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=16
+- Qwen4 lab: wide expert matvec batch=39
+0.48.064.272 slot=4 task=32 prompt eval time =   25059.63 ms /  1416 tokens (   17.70 ms per token,    56.51 tokens per second)
+0.48.064.283 slot=4 task=32 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.48.064.488 slot=4 task=32 stop processing: n_tokens = 1416, truncated = 0
+0.48.064.555 slot=5 task=33 prompt eval time =   18708.07 ms /  1416 tokens (   13.21 ms per token,    75.69 tokens per second)
+0.48.064.563 slot=5 task=33 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.48.064.735 slot=5 task=33 stop processing: n_tokens = 1416, truncated = 0
+0.48.064.792 slot=6 task=34 prompt eval time =   18708.13 ms /  1416 tokens (   13.21 ms per token,    75.69 tokens per second)
+0.48.064.798 slot=6 task=34 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.48.064.996 slot=6 task=34 stop processing: n_tokens = 1416, truncated = 0
+0.48.065.139 slot=7 task=35 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.48.084.778 slot=8 task=36 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.48.112.792 slot=9 task=37 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.48.131.574 slot=10 task=38 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.48.150.207 slot=11 task=39 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.48.169.297 slot=12 task=40 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.48.187.567 slot=13 task=41 cached n_tokens = 888, memory_seq_rm [888, end)
+0.48.187.653 slot=14 task=42 cached n_tokens = 0, memory_seq_rm [0, end)
+0.48.187.814 slot=15 task=43 cached n_tokens = 0, memory_seq_rm [0, end)
+0.48.187.970 slot=16 task=44 cached n_tokens = 0, memory_seq_rm [0, end)
+0.48.281.185 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=9
+0.54.351.687 slot=7 task=35 prompt eval time =   24994.74 ms /  1416 tokens (   17.65 ms per token,    56.65 tokens per second)
+0.54.351.699 slot=7 task=35 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.54.351.910 slot=7 task=35 stop processing: n_tokens = 1416, truncated = 0
+0.54.352.046 slot=8 task=36 prompt eval time =   18907.65 ms /  1416 tokens (   13.35 ms per token,    74.89 tokens per second)
+0.54.352.056 slot=8 task=36 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.54.352.264 slot=8 task=36 stop processing: n_tokens = 1416, truncated = 0
+0.54.352.328 slot=9 task=37 prompt eval time =   18907.69 ms /  1416 tokens (   13.35 ms per token,    74.89 tokens per second)
+0.54.352.333 slot=9 task=37 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+0.54.352.482 slot=9 task=37 stop processing: n_tokens = 1416, truncated = 0
+0.54.352.575 slot=10 task=38 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.54.371.961 slot=11 task=39 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.54.390.950 slot=12 task=40 cached n_tokens = 1412, memory_seq_rm [1412, end)
+0.54.409.276 slot=13 task=41 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.54.427.695 slot=14 task=42 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.54.449.186 slot=15 task=43 cached n_tokens = 1348, memory_seq_rm [1348, end)
+0.54.473.030 slot=16 task=44 cached n_tokens = 736, memory_seq_rm [736, end)
+0.54.473.136 slot=17 task=45 cached n_tokens = 0, memory_seq_rm [0, end)
+0.54.473.301 slot=18 task=46 cached n_tokens = 0, memory_seq_rm [0, end)
+0.54.473.456 slot=19 task=47 cached n_tokens = 0, memory_seq_rm [0, end)
+0.54.567.208 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=28
+- Qwen4 lab: wide expert matvec batch=27
+1.00.323.461 slot=10 task=38 prompt eval time =   24878.52 ms /  1416 tokens (   17.57 ms per token,    56.92 tokens per second)
+1.00.323.472 slot=10 task=38 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.00.323.672 slot=10 task=38 stop processing: n_tokens = 1416, truncated = 0
+1.00.323.736 slot=11 task=39 prompt eval time =   18721.52 ms /  1416 tokens (   13.22 ms per token,    75.63 tokens per second)
+1.00.323.739 slot=11 task=39 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.00.323.890 slot=11 task=39 stop processing: n_tokens = 1416, truncated = 0
+1.00.323.945 slot=12 task=40 prompt eval time =   18721.56 ms /  1416 tokens (   13.22 ms per token,    75.63 tokens per second)
+1.00.323.947 slot=12 task=40 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.00.324.093 slot=12 task=40 stop processing: n_tokens = 1416, truncated = 0
+1.00.324.167 slot=13 task=41 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.00.342.745 slot=14 task=42 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.00.362.372 slot=15 task=43 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.00.383.024 slot=16 task=44 cached n_tokens = 1349, memory_seq_rm [1349, end)
+1.00.403.837 slot=17 task=45 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.00.425.919 slot=18 task=46 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.00.447.665 slot=19 task=47 cached n_tokens = 583, memory_seq_rm [583, end)
+1.00.447.801 slot=20 task=48 cached n_tokens = 0, memory_seq_rm [0, end)
+1.00.447.986 slot=21 task=49 cached n_tokens = 0, memory_seq_rm [0, end)
+1.00.448.139 slot=22 task=50 cached n_tokens = 0, memory_seq_rm [0, end)
+1.00.546.317 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=14
+1.06.359.901 slot=13 task=41 prompt eval time =   24757.17 ms /  1416 tokens (   17.48 ms per token,    57.20 tokens per second)
+1.06.359.913 slot=13 task=41 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.06.360.078 slot=13 task=41 stop processing: n_tokens = 1416, truncated = 0
+1.06.360.142 slot=14 task=42 prompt eval time =   18172.18 ms /  1416 tokens (   12.83 ms per token,    77.92 tokens per second)
+1.06.360.145 slot=14 task=42 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.06.360.280 slot=14 task=42 stop processing: n_tokens = 1416, truncated = 0
+1.06.360.338 slot=15 task=43 prompt eval time =   18172.22 ms /  1416 tokens (   12.83 ms per token,    77.92 tokens per second)
+1.06.360.344 slot=15 task=43 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.06.360.483 slot=15 task=43 stop processing: n_tokens = 1416, truncated = 0
+1.06.360.555 slot=16 task=44 cached n_tokens = 1413, memory_seq_rm [1413, end)
+1.06.378.195 slot=17 task=45 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.06.395.995 slot=18 task=46 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.06.414.477 slot=19 task=47 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.06.432.758 slot=20 task=48 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.06.452.536 slot=21 task=49 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.06.472.434 slot=22 task=50 cached n_tokens = 431, memory_seq_rm [431, end)
+1.06.472.563 slot=23 task=51 cached n_tokens = 0, memory_seq_rm [0, end)
+1.06.472.723 slot=24 task=52 cached n_tokens = 0, memory_seq_rm [0, end)
+1.06.472.874 slot=25 task=54 cached n_tokens = 0, memory_seq_rm [0, end)
+1.06.563.913 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=30
+1.12.832.219 slot=16 task=44 prompt eval time =   24643.83 ms /  1417 tokens (   17.39 ms per token,    57.50 tokens per second)
+1.12.832.233 slot=16 task=44 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.12.832.414 slot=16 task=44 stop processing: n_tokens = 1417, truncated = 0
+1.12.832.488 slot=17 task=45 prompt eval time =   18359.05 ms /  1416 tokens (   12.97 ms per token,    77.13 tokens per second)
+1.12.832.493 slot=17 task=45 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.12.832.627 slot=17 task=45 stop processing: n_tokens = 1416, truncated = 0
+1.12.832.680 slot=18 task=46 prompt eval time =   18359.07 ms /  1416 tokens (   12.97 ms per token,    77.13 tokens per second)
+1.12.832.683 slot=18 task=46 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.12.832.983 slot=18 task=46 stop processing: n_tokens = 1416, truncated = 0
+1.12.833.054 slot=19 task=47 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.12.850.127 slot=20 task=48 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.12.867.917 slot=21 task=49 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.12.887.067 slot=22 task=50 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.12.910.325 slot=23 task=51 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.12.931.947 slot=24 task=52 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.12.953.771 slot=25 task=54 cached n_tokens = 279, memory_seq_rm [279, end)
+1.12.953.929 slot=26 task=53 cached n_tokens = 0, memory_seq_rm [0, end)
+1.12.954.115 slot=27 task=55 cached n_tokens = 0, memory_seq_rm [0, end)
+1.12.954.283 slot=28 task=56 cached n_tokens = 0, memory_seq_rm [0, end)
+1.13.043.896 Vulkan0 compute buffer size =   149.79 MiB
+1.19.350.494 slot=19 task=47 prompt eval time =   24876.61 ms /  1416 tokens (   17.57 ms per token,    56.92 tokens per second)
+1.19.350.507 slot=19 task=47 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.19.350.671 slot=19 task=47 stop processing: n_tokens = 1416, truncated = 0
+1.19.350.733 slot=20 task=48 prompt eval time =   18902.62 ms /  1416 tokens (   13.35 ms per token,    74.91 tokens per second)
+1.19.350.743 slot=20 task=48 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.19.350.873 slot=20 task=48 stop processing: n_tokens = 1416, truncated = 0
+1.19.350.927 slot=21 task=49 prompt eval time =   18902.63 ms /  1416 tokens (   13.35 ms per token,    74.91 tokens per second)
+1.19.350.932 slot=21 task=49 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.19.351.052 slot=21 task=49 stop processing: n_tokens = 1416, truncated = 0
+1.19.351.117 slot=22 task=50 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.19.368.524 slot=23 task=51 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.19.386.154 slot=24 task=52 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.19.403.478 slot=25 task=54 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.19.422.156 slot=26 task=53 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.19.443.966 slot=27 task=55 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.19.465.294 slot=28 task=56 cached n_tokens = 127, memory_seq_rm [127, end)
+1.19.465.475 slot=29 task=57 cached n_tokens = 0, memory_seq_rm [0, end)
+1.19.465.640 slot=30 task=58 cached n_tokens = 0, memory_seq_rm [0, end)
+1.19.553.524 Vulkan0 compute buffer size =   149.79 MiB
+- Qwen4 lab: wide expert matvec batch=12
+- Qwen4 lab: wide expert matvec batch=25
+1.26.023.989 slot=22 task=50 prompt eval time =   25575.41 ms /  1416 tokens (   18.06 ms per token,    55.37 tokens per second)
+1.26.024.004 slot=22 task=50 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.26.024.163 slot=22 task=50 stop processing: n_tokens = 1416, truncated = 0
+1.26.024.225 slot=23 task=51 prompt eval time =   19551.34 ms /  1416 tokens (   13.81 ms per token,    72.42 tokens per second)
+1.26.024.234 slot=23 task=51 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.26.024.358 slot=23 task=51 stop processing: n_tokens = 1416, truncated = 0
+1.26.024.417 slot=24 task=52 prompt eval time =   19551.37 ms /  1416 tokens (   13.81 ms per token,    72.42 tokens per second)
+1.26.024.426 slot=24 task=52 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.26.024.553 slot=24 task=52 stop processing: n_tokens = 1416, truncated = 0
+1.26.024.621 slot=25 task=54 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.26.044.886 slot=26 task=53 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.26.066.921 slot=27 task=55 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.26.089.319 slot=28 task=56 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.26.110.493 slot=29 task=57 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.26.132.217 slot=30 task=58 cached n_tokens = 1323, memory_seq_rm [1323, end)
+1.26.132.247 slot=31 task=59 cached n_tokens = 0, memory_seq_rm [0, end)
+1.26.223.661 Vulkan0 compute buffer size =   149.79 MiB
+1.28.357.089 slot=25 task=54 prompt eval time =   21883.84 ms /  1416 tokens (   15.45 ms per token,    64.71 tokens per second)
+1.28.357.102 slot=25 task=54 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.28.357.303 slot=25 task=54 stop processing: n_tokens = 1416, truncated = 0
+1.28.357.369 slot=26 task=53 prompt eval time =   15403.19 ms /  1416 tokens (   10.88 ms per token,    91.93 tokens per second)
+1.28.357.377 slot=26 task=53 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.28.357.497 slot=26 task=53 stop processing: n_tokens = 1416, truncated = 0
+1.28.357.553 slot=27 task=55 prompt eval time =   15403.19 ms /  1416 tokens (   10.88 ms per token,    91.93 tokens per second)
+1.28.357.561 slot=27 task=55 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.28.357.666 slot=27 task=55 stop processing: n_tokens = 1416, truncated = 0
+1.28.357.716 slot=28 task=56 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.28.379.913 slot=29 task=57 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.28.400.752 slot=30 task=58 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.28.423.564 slot=31 task=59 cached n_tokens = 1348, memory_seq_rm [1348, end)
+1.28.535.094 Vulkan0 compute buffer size =   149.79 MiB
+1.28.830.886 slot=28 task=56 prompt eval time =   15876.32 ms /  1416 tokens (   11.21 ms per token,    89.19 tokens per second)
+1.28.830.900 slot=28 task=56 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.28.831.020 slot=28 task=56 stop processing: n_tokens = 1416, truncated = 0
+1.28.831.082 slot=29 task=57 prompt eval time =    9365.46 ms /  1416 tokens (    6.61 ms per token,   151.19 tokens per second)
+1.28.831.091 slot=29 task=57 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.28.831.188 slot=29 task=57 stop processing: n_tokens = 1416, truncated = 0
+1.28.831.220 slot=30 task=58 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.28.852.154 slot=31 task=59 cached n_tokens = 1412, memory_seq_rm [1412, end)
+1.28.956.545 Vulkan0 compute buffer size =   149.79 MiB
+1.29.035.429 slot=30 task=58 prompt eval time =    9569.62 ms /  1416 tokens (    6.76 ms per token,   147.97 tokens per second)
+1.29.035.441 slot=30 task=58 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.29.035.552 slot=30 task=58 stop processing: n_tokens = 1416, truncated = 0
+1.29.035.608 slot=31 task=59 prompt eval time =    2903.31 ms /  1416 tokens (    2.05 ms per token,   487.72 tokens per second)
+1.29.035.617 slot=31 task=59 eval time =       0.00 ms /     1 tokens (    0.00 ms per token,     0.00 tokens per second)
+1.29.035.705 slot=31 task=59 stop processing: n_tokens = 1416, truncated = 0
+1.29.044.440 slot=1 task=73 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.148.490 Vulkan0 compute buffer size =   149.79 MiB
+1.29.199.011 slot=0 task=75 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.247.724 slot=1 task=73 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.29.268.301 slot=2 task=76 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.288.469 slot=3 task=77 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.312.744 slot=4 task=78 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.332.869 slot=5 task=79 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.352.804 slot=6 task=80 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.373.694 slot=7 task=82 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.395.721 slot=8 task=81 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.415.871 slot=9 task=83 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.436.484 slot=10 task=84 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.456.942 slot=11 task=85 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.478.593 slot=12 task=86 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.499.274 slot=13 task=87 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.519.906 slot=14 task=88 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.541.481 slot=15 task=89 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.562.129 slot=16 task=90 cached n_tokens = 1417, memory_seq_rm [1417, end)
+1.29.584.021 slot=17 task=91 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.605.710 slot=18 task=92 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.629.063 slot=19 task=93 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.650.074 slot=20 task=94 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.671.880 slot=21 task=95 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.693.528 slot=22 task=96 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.714.735 slot=23 task=97 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.736.486 slot=24 task=98 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.759.636 slot=25 task=99 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.786.375 slot=26 task=100 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.817.322 slot=27 task=101 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.847.639 slot=28 task=102 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.875.977 slot=29 task=103 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.903.702 slot=30 task=104 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.29.933.767 slot=31 task=105 cached n_tokens = 1416, memory_seq_rm [1416, end)
+1.31.181.711 Vulkan0 compute buffer size =   150.74 MiB
+1.32.148.811 slot=0 task=75 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.169.055 slot=2 task=76 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.189.351 slot=3 task=77 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.210.551 slot=4 task=78 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.232.009 slot=5 task=79 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.253.028 slot=6 task=80 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.272.306 slot=7 task=82 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.292.825 slot=8 task=81 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.312.424 slot=9 task=83 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.333.157 slot=10 task=84 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.353.898 slot=11 task=85 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.374.729 slot=12 task=86 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.395.558 slot=13 task=87 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.417.026 slot=14 task=88 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.443.464 slot=15 task=89 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.470.425 slot=16 task=90 cached n_tokens = 1429, memory_seq_rm [1429, end)
+1.32.492.967 slot=17 task=91 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.518.211 slot=18 task=92 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.543.982 slot=19 task=93 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.566.985 slot=20 task=94 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.588.545 slot=21 task=95 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.609.325 slot=22 task=96 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.630.698 slot=23 task=97 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.658.714 slot=24 task=98 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.684.578 slot=25 task=99 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.707.295 slot=26 task=100 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.733.741 slot=27 task=101 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.761.681 slot=28 task=102 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.787.771 slot=29 task=103 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.813.698 slot=30 task=104 cached n_tokens = 1428, memory_seq_rm [1428, end)
+1.32.840.081 slot=31 task=105 cached n_tokens = 1428, memory_seq_rm [1428, end)
+- Qwen4 lab: wide expert matvec batch=31
+6.57.727.877 slot=1 task=73 prompt eval time =    3104.14 ms /    16 tokens (  194.01 ms per token,     5.15 tokens per second)
+6.57.727.884 slot=1 task=73 eval time =  325573.78 ms /  2048 tokens (  159.05 ms per token,     6.29 tokens per second)
+6.57.728.122 slot=1 task=73 stop processing: n_tokens = 3479, truncated = 0
+6.57.819.238 Vulkan0 compute buffer size =   150.74 MiB
+6.58.040.534 slot=0 task=75 prompt eval time =    4163.33 ms /    16 tokens (  260.21 ms per token,     3.84 tokens per second)
+6.58.040.542 slot=0 task=75 eval time =  324672.65 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.040.749 slot=0 task=75 stop processing: n_tokens = 3479, truncated = 0
+6.58.040.995 slot=2 task=76 prompt eval time =    4094.37 ms /    16 tokens (  255.90 ms per token,     3.91 tokens per second)
+6.58.041.000 slot=2 task=76 eval time =  324672.87 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.041.172 slot=2 task=76 stop processing: n_tokens = 3479, truncated = 0
+6.58.041.340 slot=3 task=77 prompt eval time =    4074.33 ms /    16 tokens (  254.65 ms per token,     3.93 tokens per second)
+6.58.041.345 slot=3 task=77 eval time =  324673.15 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.041.505 slot=3 task=77 stop processing: n_tokens = 3479, truncated = 0
+6.58.041.677 slot=4 task=78 prompt eval time =    4050.17 ms /    16 tokens (  253.14 ms per token,     3.95 tokens per second)
+6.58.041.684 slot=4 task=78 eval time =  324673.37 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.041.840 slot=4 task=78 stop processing: n_tokens = 3479, truncated = 0
+6.58.041.991 slot=5 task=79 prompt eval time =    4030.15 ms /    16 tokens (  251.88 ms per token,     3.97 tokens per second)
+6.58.041.996 slot=5 task=79 eval time =  324673.67 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.042.127 slot=5 task=79 stop processing: n_tokens = 3479, truncated = 0
+6.58.042.284 slot=6 task=80 prompt eval time =    4010.20 ms /    16 tokens (  250.64 ms per token,     3.99 tokens per second)
+6.58.042.289 slot=6 task=80 eval time =  324673.89 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.042.417 slot=6 task=80 stop processing: n_tokens = 3479, truncated = 0
+6.58.042.546 slot=7 task=82 prompt eval time =    3989.38 ms /    16 tokens (  249.34 ms per token,     4.01 tokens per second)
+6.58.042.551 slot=7 task=82 eval time =  324674.11 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.042.686 slot=7 task=82 stop processing: n_tokens = 3479, truncated = 0
+6.58.042.813 slot=8 task=81 prompt eval time =    3967.42 ms /    16 tokens (  247.96 ms per token,     4.03 tokens per second)
+6.58.042.817 slot=8 task=81 eval time =  324674.31 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.042.945 slot=8 task=81 stop processing: n_tokens = 3479, truncated = 0
+6.58.043.086 slot=9 task=83 prompt eval time =    3947.32 ms /    16 tokens (  246.71 ms per token,     4.05 tokens per second)
+6.58.043.090 slot=9 task=83 eval time =  324674.51 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.043.212 slot=9 task=83 stop processing: n_tokens = 3479, truncated = 0
+6.58.043.336 slot=10 task=84 prompt eval time =    3926.81 ms /    16 tokens (  245.43 ms per token,     4.07 tokens per second)
+6.58.043.341 slot=10 task=84 eval time =  324674.70 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.043.457 slot=10 task=84 stop processing: n_tokens = 3479, truncated = 0
+6.58.043.580 slot=11 task=85 prompt eval time =    3906.40 ms /    16 tokens (  244.15 ms per token,     4.10 tokens per second)
+6.58.043.585 slot=11 task=85 eval time =  324674.90 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.043.708 slot=11 task=85 stop processing: n_tokens = 3479, truncated = 0
+6.58.043.819 slot=12 task=86 prompt eval time =    3884.82 ms /    16 tokens (  242.80 ms per token,     4.12 tokens per second)
+6.58.043.824 slot=12 task=86 eval time =  324675.07 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.043.951 slot=12 task=86 stop processing: n_tokens = 3479, truncated = 0
+6.58.044.077 slot=13 task=87 prompt eval time =    3864.27 ms /    16 tokens (  241.52 ms per token,     4.14 tokens per second)
+6.58.044.082 slot=13 task=87 eval time =  324675.29 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.044.214 slot=13 task=87 stop processing: n_tokens = 3479, truncated = 0
+6.58.044.333 slot=14 task=88 prompt eval time =    3843.60 ms /    16 tokens (  240.22 ms per token,     4.16 tokens per second)
+6.58.044.338 slot=14 task=88 eval time =  324675.48 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.044.461 slot=14 task=88 stop processing: n_tokens = 3479, truncated = 0
+6.58.044.571 slot=15 task=89 prompt eval time =    3822.09 ms /    16 tokens (  238.88 ms per token,     4.19 tokens per second)
+6.58.044.576 slot=15 task=89 eval time =  324675.66 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.044.695 slot=15 task=89 stop processing: n_tokens = 3479, truncated = 0
+6.58.044.812 slot=16 task=90 prompt eval time =    3801.52 ms /    16 tokens (  237.60 ms per token,     4.21 tokens per second)
+6.58.044.817 slot=16 task=90 eval time =  324675.83 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.044.923 slot=16 task=90 stop processing: n_tokens = 3480, truncated = 0
+6.58.045.024 slot=17 task=91 prompt eval time =    3779.89 ms /    16 tokens (  236.24 ms per token,     4.23 tokens per second)
+6.58.045.029 slot=17 task=91 eval time =  324675.78 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.045.251 slot=17 task=91 stop processing: n_tokens = 3479, truncated = 0
+6.58.045.372 slot=18 task=92 prompt eval time =    3758.51 ms /    16 tokens (  234.91 ms per token,     4.26 tokens per second)
+6.58.045.375 slot=18 task=92 eval time =  324675.79 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.045.477 slot=18 task=92 stop processing: n_tokens = 3479, truncated = 0
+6.58.045.595 slot=19 task=93 prompt eval time =    3735.42 ms /    16 tokens (  233.46 ms per token,     4.28 tokens per second)
+6.58.045.598 slot=19 task=93 eval time =  324675.77 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.045.710 slot=19 task=93 stop processing: n_tokens = 3479, truncated = 0
+6.58.045.808 slot=20 task=94 prompt eval time =    3714.78 ms /    16 tokens (  232.17 ms per token,     4.31 tokens per second)
+6.58.045.812 slot=20 task=94 eval time =  324675.65 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.045.928 slot=20 task=94 stop processing: n_tokens = 3479, truncated = 0
+6.58.046.022 slot=21 task=95 prompt eval time =    3693.24 ms /    16 tokens (  230.83 ms per token,     4.33 tokens per second)
+6.58.046.025 slot=21 task=95 eval time =  324675.57 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.046.134 slot=21 task=95 stop processing: n_tokens = 3479, truncated = 0
+6.58.046.232 slot=22 task=96 prompt eval time =    3671.87 ms /    16 tokens (  229.49 ms per token,     4.36 tokens per second)
+6.58.046.237 slot=22 task=96 eval time =  324675.50 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.046.348 slot=22 task=96 stop processing: n_tokens = 3479, truncated = 0
+6.58.046.456 slot=23 task=97 prompt eval time =    3651.04 ms /    16 tokens (  228.19 ms per token,     4.38 tokens per second)
+6.58.046.459 slot=23 task=97 eval time =  324675.39 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.046.569 slot=23 task=97 stop processing: n_tokens = 3479, truncated = 0
+6.58.046.675 slot=24 task=98 prompt eval time =    3629.57 ms /    16 tokens (  226.85 ms per token,     4.41 tokens per second)
+6.58.046.679 slot=24 task=98 eval time =  324675.29 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.046.787 slot=24 task=98 stop processing: n_tokens = 3479, truncated = 0
+6.58.048.593 slot=25 task=99 prompt eval time =    3606.74 ms /    16 tokens (  225.42 ms per token,     4.44 tokens per second)
+6.58.048.644 slot=25 task=99 eval time =  324676.89 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.048.759 slot=25 task=99 stop processing: n_tokens = 3479, truncated = 0
+6.58.048.871 slot=26 task=100 prompt eval time =    3580.39 ms /    16 tokens (  223.77 ms per token,     4.47 tokens per second)
+6.58.048.874 slot=26 task=100 eval time =  324676.82 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.048.983 slot=26 task=100 stop processing: n_tokens = 3479, truncated = 0
+6.58.049.205 slot=27 task=101 prompt eval time =    3549.73 ms /    16 tokens (  221.86 ms per token,     4.51 tokens per second)
+6.58.049.208 slot=27 task=101 eval time =  324676.84 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.049.432 slot=27 task=101 stop processing: n_tokens = 3479, truncated = 0
+6.58.049.564 slot=28 task=102 prompt eval time =    3519.62 ms /    16 tokens (  219.98 ms per token,     4.55 tokens per second)
+6.58.049.567 slot=28 task=102 eval time =  324676.96 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.049.675 slot=28 task=102 stop processing: n_tokens = 3479, truncated = 0
+6.58.049.781 slot=29 task=103 prompt eval time =    3491.61 ms /    16 tokens (  218.23 ms per token,     4.58 tokens per second)
+6.58.049.784 slot=29 task=103 eval time =  324676.91 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.049.884 slot=29 task=103 stop processing: n_tokens = 3479, truncated = 0
+6.58.049.981 slot=30 task=104 prompt eval time =    3464.17 ms /    16 tokens (  216.51 ms per token,     4.62 tokens per second)
+6.58.049.984 slot=30 task=104 eval time =  324676.89 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.050.082 slot=30 task=104 stop processing: n_tokens = 3479, truncated = 0
+6.58.050.168 slot=31 task=105 prompt eval time =    3434.25 ms /    16 tokens (  214.64 ms per token,     4.66 tokens per second)
+6.58.050.171 slot=31 task=105 eval time =  324676.84 ms /  2048 tokens (  158.61 ms per token,     6.30 tokens per second)
+6.58.050.259 slot=31 task=105 stop processing: n_tokens = 3479, truncated = 0
+7.00.045.526 slot=17 task=2155 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.144.109 Vulkan0 compute buffer size =   150.74 MiB
+7.00.203.717 slot=0 task=2166 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.212.317 slot=1 task=2181 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.221.650 slot=2 task=2164 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.231.338 slot=3 task=2162 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.240.339 slot=4 task=2160 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.249.395 slot=5 task=2170 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.258.503 slot=6 task=2184 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.268.223 slot=7 task=2159 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.279.810 slot=8 task=2182 cached n_tokens = 0, memory_seq_rm [0, end)
+7.00.420.909 Vulkan0 compute buffer size =   150.74 MiB
+7.07.894.738 slot=0 task=2166 cached n_tokens = 39, memory_seq_rm [39, end)
+7.07.998.341 slot=1 task=2181 cached n_tokens = 9, memory_seq_rm [9, end)
+7.08.018.680 slot=2 task=2164 cached n_tokens = 20, memory_seq_rm [20, end)
+7.08.037.474 slot=3 task=2162 cached n_tokens = 16, memory_seq_rm [16, end)
+7.08.059.467 slot=4 task=2160 cached n_tokens = 8, memory_seq_rm [8, end)
+7.08.078.135 slot=5 task=2170 cached n_tokens = 55, memory_seq_rm [55, end)
+7.08.097.553 slot=6 task=2184 cached n_tokens = 22, memory_seq_rm [22, end)
+7.08.116.414 slot=7 task=2159 cached n_tokens = 22, memory_seq_rm [22, end)
+7.08.134.721 slot=8 task=2182 cached n_tokens = 3905, memory_seq_rm [3905, end)
+7.08.140.491 slot=9 task=2165 cached n_tokens = 0, memory_seq_rm [0, end)
+7.16.053.076 slot=0 task=2166 cached n_tokens = 103, memory_seq_rm [103, end)
+7.16.072.036 slot=1 task=2181 cached n_tokens = 73, memory_seq_rm [73, end)
+7.16.091.257 slot=2 task=2164 cached n_tokens = 84, memory_seq_rm [84, end)
+7.16.109.963 slot=3 task=2162 cached n_tokens = 80, memory_seq_rm [80, end)
+7.16.131.763 slot=4 task=2160 cached n_tokens = 72, memory_seq_rm [72, end)
+7.16.152.048 slot=6 task=2184 cached n_tokens = 86, memory_seq_rm [86, end)
+7.16.174.058 slot=7 task=2159 cached n_tokens = 86, memory_seq_rm [86, end)
+7.16.196.093 slot=8 task=2182 cached n_tokens = 4017, memory_seq_rm [4017, end)
+7.16.217.847 slot=9 task=2165 cached n_tokens = 3532, memory_seq_rm [3532, end)
+7.16.223.810 slot=10 task=2180 cached n_tokens = 0, memory_seq_rm [0, end)
+- Qwen4 lab: wide expert matvec batch=15
+- Qwen4 lab: wide expert matvec batch=10
+7.23.986.814 slot=8 task=2182 cached n_tokens = 4081, memory_seq_rm [4081, end)
+7.24.010.902 slot=9 task=2165 cached n_tokens = 4017, memory_seq_rm [4017, end)
+7.24.032.395 slot=10 task=2180 cached n_tokens = 3518, memory_seq_rm [3518, end)
+7.24.038.602 slot=11 task=2169 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.048.129 slot=12 task=2183 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.057.202 slot=13 task=2179 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.068.190 slot=14 task=2161 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.080.237 slot=15 task=2168 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.092.116 slot=16 task=2174 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.094.875 slot=17 task=2155 cached n_tokens = 33, memory_seq_rm [33, end)
+7.24.121.926 slot=18 task=2163 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.130.601 slot=19 task=2186 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.140.856 slot=20 task=2175 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.149.909 slot=21 task=2157 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.159.509 slot=22 task=2167 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.171.579 slot=23 task=2171 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.182.832 slot=24 task=2173 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.194.559 slot=25 task=2172 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.208.944 slot=26 task=2178 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.223.625 slot=27 task=2177 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.240.318 slot=28 task=2158 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.256.263 slot=29 task=2176 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.272.448 slot=30 task=2187 cached n_tokens = 0, memory_seq_rm [0, end)
+7.24.287.868 slot=31 task=2185 cached n_tokens = 0, memory_seq_rm [0, end)
+- Qwen4 lab: wide expert matvec batch=11
+7.27.545.541 slot=9 task=2165 cached n_tokens = 4081, memory_seq_rm [4081, end)
+7.27.565.667 slot=10 task=2180 cached n_tokens = 4017, memory_seq_rm [4017, end)
+7.27.583.830 slot=11 task=2169 cached n_tokens = 31, memory_seq_rm [31, end)
+7.27.602.896 slot=12 task=2183 cached n_tokens = 8, memory_seq_rm [8, end)
+7.27.621.728 slot=13 task=2179 cached n_tokens = 19, memory_seq_rm [19, end)
+7.27.642.518 slot=14 task=2161 cached n_tokens = 8, memory_seq_rm [8, end)
+7.27.661.939 slot=15 task=2168 cached n_tokens = 33, memory_seq_rm [33, end)
+7.27.684.597 slot=16 task=2174 cached n_tokens = 30, memory_seq_rm [30, end)
+7.27.710.099 slot=17 task=2155 cached n_tokens = 97, memory_seq_rm [97, end)
+7.27.735.161 slot=18 task=2163 cached n_tokens = 31, memory_seq_rm [31, end)
+7.27.756.719 slot=19 task=2186 cached n_tokens = 27, memory_seq_rm [27, end)
+7.27.777.967 slot=20 task=2175 cached n_tokens = 30, memory_seq_rm [30, end)
+7.27.800.608 slot=21 task=2157 cached n_tokens = 28, memory_seq_rm [28, end)
+7.27.822.243 slot=22 task=2167 cached n_tokens = 19, memory_seq_rm [19, end)
+7.27.844.830 slot=23 task=2171 cached n_tokens = 19, memory_seq_rm [19, end)
+7.27.867.291 slot=24 task=2173 cached n_tokens = 19, memory_seq_rm [19, end)
+7.27.889.784 slot=25 task=2172 cached n_tokens = 8, memory_seq_rm [8, end)
+7.27.914.442 slot=26 task=2178 cached n_tokens = 19, memory_seq_rm [19, end)
+7.27.940.995 slot=27 task=2177 cached n_tokens = 31, memory_seq_rm [31, end)
+7.27.972.102 slot=28 task=2158 cached n_tokens = 31, memory_seq_rm [31, end)
+7.27.997.733 slot=29 task=2176 cached n_tokens = 30, memory_seq_rm [30, end)
+7.28.030.780 slot=30 task=2187 cached n_tokens = 8, memory_seq_rm [8, end)
+7.28.054.201 slot=31 task=2185 cached n_tokens = 19, memory_seq_rm [19, end)
+- Qwen4 lab: wide expert matvec batch=23
+7.31.886.869 slot=10 task=2180 cached n_tokens = 4081, memory_seq_rm [4081, end)
+7.31.907.665 slot=11 task=2169 cached n_tokens = 95, memory_seq_rm [95, end)
+7.31.931.321 slot=12 task=2183 cached n_tokens = 72, memory_seq_rm [72, end)
+7.31.954.054 slot=13 task=2179 cached n_tokens = 83, memory_seq_rm [83, end)
+7.31.976.349 slot=14 task=2161 cached n_tokens = 72, memory_seq_rm [72, end)
+7.31.999.772 slot=15 task=2168 cached n_tokens = 97, memory_seq_rm [97, end)
+7.32.023.753 slot=16 task=2174 cached n_tokens = 94, memory_seq_rm [94, end)
+7.32.046.301 slot=18 task=2163 cached n_tokens = 95, memory_seq_rm [95, end)
+7.32.072.222 slot=19 task=2186 cached n_tokens = 91, memory_seq_rm [91, end)
+7.32.096.898 slot=20 task=2175 cached n_tokens = 94, memory_seq_rm [94, end)
+7.32.123.340 slot=21 task=2157 cached n_tokens = 92, memory_seq_rm [92, end)
+7.32.149.174 slot=22 task=2167 cached n_tokens = 83, memory_seq_rm [83, end)
+7.32.175.062 slot=23 task=2171 cached n_tokens = 83, memory_seq_rm [83, end)
+7.32.198.839 slot=24 task=2173 cached n_tokens = 83, memory_seq_rm [83, end)
+7.32.223.299 slot=25 task=2172 cached n_tokens = 72, memory_seq_rm [72, end)
+7.32.248.056 slot=26 task=2178 cached n_tokens = 83, memory_seq_rm [83, end)
+7.32.272.423 slot=27 task=2177 cached n_tokens = 95, memory_seq_rm [95, end)
+7.32.295.273 slot=28 task=2158 cached n_tokens = 95, memory_seq_rm [95, end)
+7.32.320.659 slot=29 task=2176 cached n_tokens = 94, memory_seq_rm [94, end)
+7.32.346.186 slot=30 task=2187 cached n_tokens = 72, memory_seq_rm [72, end)
+7.32.369.612 slot=31 task=2185 cached n_tokens = 83, memory_seq_rm [83, end)
+- Qwen4 lab: wide expert matvec batch=17
+- Qwen4 lab: wide expert matvec batch=21
+7.33.256.960 slot=5 task=2170 prompt eval time =   15809.28 ms /    59 tokens (  267.95 ms per token,     3.73 tokens per second)
+7.33.256.969 slot=5 task=2170 eval time =   17203.68 ms /     8 tokens ( 2457.67 ms per token,     0.41 tokens per second)
+7.33.257.127 slot=5 task=2170 stop processing: n_tokens = 66, truncated = 0
+7.33.352.021 Vulkan0 compute buffer size =   150.74 MiB
+- Qwen4 lab: wide expert matvec batch=26
+7.33.560.490 slot=0 task=2166 prompt eval time =   23788.15 ms /   107 tokens (  222.32 ms per token,     4.50 tokens per second)
+7.33.560.503 slot=0 task=2166 eval time =    9574.04 ms /     8 tokens ( 1367.72 ms per token,     0.73 tokens per second)
+7.33.560.661 slot=0 task=2166 stop processing: n_tokens = 114, truncated = 0
+7.33.560.725 slot=1 task=2181 prompt eval time =   23779.47 ms /    77 tokens (  308.82 ms per token,     3.24 tokens per second)
+7.33.560.728 slot=1 task=2181 eval time =    9574.24 ms /     8 tokens ( 1367.75 ms per token,     0.73 tokens per second)
+7.33.560.840 slot=1 task=2181 stop processing: n_tokens = 84, truncated = 0
+7.33.560.899 slot=2 task=2164 prompt eval time =   23770.58 ms /    88 tokens (  270.12 ms per token,     3.70 tokens per second)
+7.33.560.902 slot=2 task=2164 eval time =    9574.32 ms /     8 tokens ( 1367.76 ms per token,     0.73 tokens per second)
+7.33.561.014 slot=2 task=2164 stop processing: n_tokens = 95, truncated = 0
+7.33.561.070 slot=3 task=2162 prompt eval time =   23761.27 ms /    84 tokens (  282.87 ms per token,     3.54 tokens per second)
+7.33.561.075 slot=3 task=2162 eval time =    9574.44 ms /     8 tokens ( 1367.78 ms per token,     0.73 tokens per second)
+7.33.561.155 slot=3 task=2162 stop processing: n_tokens = 91, truncated = 0
+7.33.561.207 slot=4 task=2160 prompt eval time =   23751.74 ms /    76 tokens (  312.52 ms per token,     3.20 tokens per second)
+7.33.561.210 slot=4 task=2160 eval time =    9574.53 ms /     8 tokens ( 1367.79 ms per token,     0.73 tokens per second)
+7.33.561.282 slot=4 task=2160 stop processing: n_tokens = 83, truncated = 0
+7.33.561.329 slot=6 task=2184 prompt eval time =   23733.76 ms /    90 tokens (  263.71 ms per token,     3.79 tokens per second)
+7.33.561.332 slot=6 task=2184 eval time =    9574.55 ms /     8 tokens ( 1367.79 ms per token,     0.73 tokens per second)
+7.33.561.403 slot=6 task=2184 stop processing: n_tokens = 97, truncated = 0
+7.33.561.741 slot=7 task=2159 prompt eval time =   23724.48 ms /    90 tokens (  263.61 ms per token,     3.79 tokens per second)
+7.33.561.745 slot=7 task=2159 eval time =    9574.89 ms /     8 tokens ( 1367.84 ms per token,     0.73 tokens per second)
+7.33.561.841 slot=7 task=2159 stop processing: n_tokens = 97, truncated = 0
+7.33.654.978 Vulkan0 compute buffer size =   150.74 MiB
+7.33.798.663 slot=8 task=2182 prompt eval time =   27271.07 ms /  4085 tokens (    6.68 ms per token,   149.79 tokens per second)
+7.33.798.675 slot=8 task=2182 eval time =    6253.07 ms /     8 tokens (  893.30 ms per token,     1.12 tokens per second)
+7.33.799.017 slot=8 task=2182 stop processing: n_tokens = 4092, truncated = 0
+7.33.903.359 Vulkan0 compute buffer size =   150.74 MiB
+7.34.045.462 slot=9 task=2165 prompt eval time =   23751.60 ms /  4085 tokens (    5.81 ms per token,   171.99 tokens per second)
+7.34.045.474 slot=9 task=2165 eval time =    2158.65 ms /     8 tokens (  308.38 ms per token,     3.24 tokens per second)
+7.34.045.806 slot=9 task=2165 stop processing: n_tokens = 4092, truncated = 0
+7.34.046.162 slot=17 task=2155 prompt eval time =   31850.63 ms /   101 tokens (  315.35 ms per token,     3.17 tokens per second)
+7.34.046.172 slot=17 task=2155 eval time =    2159.32 ms /     8 tokens (  308.47 ms per token,     3.24 tokens per second)
+7.34.046.266 slot=17 task=2155 stop processing: n_tokens = 108, truncated = 0
+7.34.140.610 Vulkan0 compute buffer size =   150.74 MiB
+7.34.304.616 slot=10 task=2180 prompt eval time =   16585.18 ms /  4085 tokens (    4.06 ms per token,   246.30 tokens per second)
+7.34.304.629 slot=10 task=2180 eval time =    1501.19 ms /     8 tokens (  214.46 ms per token,     4.66 tokens per second)
+7.34.304.973 slot=10 task=2180 stop processing: n_tokens = 4092, truncated = 0
+7.34.305.053 slot=11 task=2169 prompt eval time =    8770.80 ms /    99 tokens (   88.59 ms per token,    11.29 tokens per second)
+7.34.305.059 slot=11 task=2169 eval time =    1501.59 ms /     8 tokens (  214.51 ms per token,     4.66 tokens per second)
+7.34.305.157 slot=11 task=2169 stop processing: n_tokens = 106, truncated = 0
+7.34.305.219 slot=12 task=2183 prompt eval time =    8761.53 ms /    76 tokens (  115.28 ms per token,     8.67 tokens per second)
+7.34.305.226 slot=12 task=2183 eval time =    1501.72 ms /     8 tokens (  214.53 ms per token,     4.66 tokens per second)
+7.34.305.312 slot=12 task=2183 stop processing: n_tokens = 83, truncated = 0
+7.34.305.370 slot=13 task=2179 prompt eval time =    8752.62 ms /    87 tokens (  100.60 ms per token,     9.94 tokens per second)
+7.34.305.376 slot=13 task=2179 eval time =    1501.83 ms /     8 tokens (  214.55 ms per token,     4.66 tokens per second)
+7.34.305.451 slot=13 task=2179 stop processing: n_tokens = 94, truncated = 0
+7.34.305.510 slot=14 task=2161 prompt eval time =    8742.92 ms /    76 tokens (  115.04 ms per token,     8.69 tokens per second)
+7.34.305.517 slot=14 task=2161 eval time =    1501.93 ms /     8 tokens (  214.56 ms per token,     4.66 tokens per second)
+7.34.305.595 slot=14 task=2161 stop processing: n_tokens = 83, truncated = 0
+7.34.305.657 slot=15 task=2168 prompt eval time =    8732.03 ms /   101 tokens (   86.46 ms per token,    11.57 tokens per second)
+7.34.305.662 slot=15 task=2168 eval time =    1502.03 ms /     8 tokens (  214.58 ms per token,     4.66 tokens per second)
+7.34.305.723 slot=15 task=2168 stop processing: n_tokens = 108, truncated = 0
+7.34.305.781 slot=16 task=2174 prompt eval time =    8720.27 ms /    98 tokens (   88.98 ms per token,    11.24 tokens per second)
+7.34.305.784 slot=16 task=2174 eval time =    1502.12 ms /     8 tokens (  214.59 ms per token,     4.66 tokens per second)
+7.34.305.838 slot=16 task=2174 stop processing: n_tokens = 105, truncated = 0
+7.34.305.949 slot=18 task=2163 prompt eval time =    8689.18 ms /    99 tokens (   87.77 ms per token,    11.39 tokens per second)
+7.34.305.952 slot=18 task=2163 eval time =    1502.20 ms /     8 tokens (  214.60 ms per token,     4.66 tokens per second)
+7.34.306.014 slot=18 task=2163 stop processing: n_tokens = 106, truncated = 0
+7.34.306.070 slot=19 task=2186 prompt eval time =    8678.57 ms /    95 tokens (   91.35 ms per token,    10.95 tokens per second)
+7.34.306.072 slot=19 task=2186 eval time =    1502.29 ms /     8 tokens (  214.61 ms per token,     4.66 tokens per second)
+7.34.306.177 slot=19 task=2186 stop processing: n_tokens = 102, truncated = 0
+7.34.306.239 slot=20 task=2175 prompt eval time =    8669.93 ms /    98 tokens (   88.47 ms per token,    11.30 tokens per second)
+7.34.306.243 slot=20 task=2175 eval time =    1502.41 ms /     8 tokens (  214.63 ms per token,     4.66 tokens per second)
+7.34.306.296 slot=20 task=2175 stop processing: n_tokens = 105, truncated = 0
+7.34.306.570 slot=21 task=2157 prompt eval time =    8659.93 ms /    96 tokens (   90.21 ms per token,    11.09 tokens per second)
+7.34.306.614 slot=21 task=2157 eval time =    1502.68 ms /     8 tokens (  214.67 ms per token,     4.66 tokens per second)
+7.34.306.810 slot=21 task=2157 stop processing: n_tokens = 103, truncated = 0
+7.34.306.914 slot=22 task=2167 prompt eval time =    8650.87 ms /    87 tokens (   99.44 ms per token,    10.06 tokens per second)
+7.34.306.925 slot=22 task=2167 eval time =    1503.01 ms /     8 tokens (  214.72 ms per token,     4.66 tokens per second)
+7.34.307.072 slot=22 task=2167 stop processing: n_tokens = 94, truncated = 0
+7.34.307.148 slot=23 task=2171 prompt eval time =    8640.98 ms /    87 tokens (   99.32 ms per token,    10.07 tokens per second)
+7.34.307.157 slot=23 task=2171 eval time =    1503.20 ms /     8 tokens (  214.74 ms per token,     4.66 tokens per second)
+7.34.307.234 slot=23 task=2171 stop processing: n_tokens = 94, truncated = 0
+7.34.307.318 slot=24 task=2173 prompt eval time =    8629.26 ms /    87 tokens (   99.19 ms per token,    10.08 tokens per second)
+7.34.307.328 slot=24 task=2173 eval time =    1503.33 ms /     8 tokens (  214.76 ms per token,     4.66 tokens per second)
+7.34.307.413 slot=24 task=2173 stop processing: n_tokens = 94, truncated = 0
+7.34.307.484 slot=25 task=2172 prompt eval time =    8617.73 ms /    76 tokens (  113.39 ms per token,     8.82 tokens per second)
+7.34.307.491 slot=25 task=2172 eval time =    1503.46 ms /     8 tokens (  214.78 ms per token,     4.66 tokens per second)
+7.34.307.552 slot=25 task=2172 stop processing: n_tokens = 83, truncated = 0
+7.34.307.651 slot=26 task=2178 prompt eval time =    8606.52 ms /    87 tokens (   98.93 ms per token,    10.11 tokens per second)
+7.34.307.655 slot=26 task=2178 eval time =    1503.59 ms /     8 tokens (  214.80 ms per token,     4.66 tokens per second)
+7.34.307.792 slot=26 task=2178 stop processing: n_tokens = 94, truncated = 0
+7.34.307.876 slot=27 task=2177 prompt eval time =    8591.88 ms /    99 tokens (   86.79 ms per token,    11.52 tokens per second)
+7.34.307.880 slot=27 task=2177 eval time =    1503.77 ms /     8 tokens (  214.82 ms per token,     4.65 tokens per second)
+7.34.307.974 slot=27 task=2177 stop processing: n_tokens = 106, truncated = 0
+7.34.308.058 slot=28 task=2158 prompt eval time =    8577.33 ms /    99 tokens (   86.64 ms per token,    11.54 tokens per second)
+7.34.308.062 slot=28 task=2158 eval time =    1503.92 ms /     8 tokens (  214.85 ms per token,     4.65 tokens per second)
+7.34.308.107 slot=28 task=2158 stop processing: n_tokens = 106, truncated = 0
+7.34.308.158 slot=29 task=2176 prompt eval time =    8560.32 ms /    98 tokens (   87.35 ms per token,    11.45 tokens per second)
+7.34.308.162 slot=29 task=2176 eval time =    1503.98 ms /     8 tokens (  214.85 ms per token,     4.65 tokens per second)
+7.34.308.198 slot=29 task=2176 stop processing: n_tokens = 105, truncated = 0
+7.34.308.255 slot=30 task=2187 prompt eval time =    8544.82 ms /    76 tokens (  112.43 ms per token,     8.89 tokens per second)
+7.34.308.259 slot=30 task=2187 eval time =    1504.04 ms /     8 tokens (  214.86 ms per token,     4.65 tokens per second)
+7.34.308.289 slot=30 task=2187 stop processing: n_tokens = 83, truncated = 0
+7.34.308.346 slot=31 task=2185 prompt eval time =    8528.38 ms /    87 tokens (   98.03 ms per token,    10.20 tokens per second)
+7.34.308.349 slot=31 task=2185 eval time =    1504.07 ms /     8 tokens (  214.87 ms per token,     4.65 tokens per second)
+7.34.308.375 slot=31 task=2185 stop processing: n_tokens = 94, truncated = 0
+7.34.539.811 slot=0 task=2201 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.550.231 slot=15 task=2202 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.561.415 slot=18 task=2206 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.573.859 slot=20 task=2204 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.585.120 slot=24 task=2205 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.596.141 slot=31 task=2203 cached n_tokens = 0, memory_seq_rm [0, end)
+7.34.682.806 Vulkan0 compute buffer size =   150.74 MiB
+- Qwen4 lab: wide expert matvec batch=13
+7.35.181.545 slot=0 task=2201 cached n_tokens = 32, memory_seq_rm [32, end)
+7.35.277.782 slot=1 task=2226 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.285.368 slot=2 task=2214 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.294.056 slot=3 task=2224 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.303.274 slot=4 task=2212 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.306.503 slot=5 task=2228 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.315.599 slot=6 task=2210 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.324.421 slot=7 task=2227 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.335.370 slot=8 task=2220 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.348.085 slot=9 task=2207 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.359.438 slot=10 task=2225 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.370.869 slot=11 task=2218 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.379.454 slot=12 task=2223 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.391.250 slot=13 task=2217 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.398.952 slot=14 task=2215 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.399.081 slot=15 task=2202 cached n_tokens = 13, memory_seq_rm [13, end)
+7.35.428.946 slot=16 task=2213 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.436.804 slot=17 task=2222 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.436.977 slot=18 task=2206 cached n_tokens = 27, memory_seq_rm [27, end)
+7.35.464.959 slot=19 task=2231 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.465.074 slot=20 task=2204 cached n_tokens = 21, memory_seq_rm [21, end)
+7.35.493.469 slot=21 task=2230 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.504.951 slot=22 task=2221 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.516.279 slot=23 task=2211 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.516.451 slot=24 task=2205 cached n_tokens = 27, memory_seq_rm [27, end)
+7.35.548.606 slot=25 task=2232 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.560.723 slot=26 task=2208 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.572.177 slot=27 task=2229 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.583.796 slot=28 task=2233 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.595.443 slot=29 task=2219 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.607.132 slot=30 task=2216 cached n_tokens = 0, memory_seq_rm [0, end)
+7.35.607.355 slot=31 task=2203 cached n_tokens = 27, memory_seq_rm [27, end)
+7.35.711.719 Vulkan0 compute buffer size =   150.74 MiB
+- Qwen4 lab: wide expert matvec batch=34
+- Qwen4 lab: wide expert matvec batch=18
+- Qwen4 lab: wide expert matvec batch=22
+- Qwen4 lab: wide expert matvec batch=19
+- Qwen4 lab: wide expert matvec batch=37
+7.38.702.929 slot=0 task=2201 cached n_tokens = 96, memory_seq_rm [96, end)
+7.38.825.034 slot=1 task=2226 cached n_tokens = 8, memory_seq_rm [8, end)
+7.38.845.719 slot=2 task=2214 cached n_tokens = 9, memory_seq_rm [9, end)
+7.38.866.124 slot=3 task=2224 cached n_tokens = 21, memory_seq_rm [21, end)
+7.38.886.390 slot=4 task=2212 cached n_tokens = 11, memory_seq_rm [11, end)
+7.38.905.750 slot=5 task=2228 cached n_tokens = 45, memory_seq_rm [45, end)
+7.38.923.977 slot=6 task=2210 cached n_tokens = 3, memory_seq_rm [3, end)
+7.38.942.942 slot=7 task=2227 cached n_tokens = 21, memory_seq_rm [21, end)
+7.38.962.753 slot=8 task=2220 cached n_tokens = 3, memory_seq_rm [3, end)
+7.38.983.228 slot=9 task=2207 cached n_tokens = 27, memory_seq_rm [27, end)
+7.39.004.298 slot=10 task=2225 cached n_tokens = 3, memory_seq_rm [3, end)
+7.39.026.366 slot=11 task=2218 cached n_tokens = 43, memory_seq_rm [43, end)
+7.39.049.654 slot=12 task=2223 cached n_tokens = 21, memory_seq_rm [21, end)
+7.39.071.036 slot=13 task=2217 cached n_tokens = 43, memory_seq_rm [43, end)
+7.39.094.238 slot=14 task=2215 cached n_tokens = 3, memory_seq_rm [3, end)
+7.39.118.186 slot=15 task=2202 cached n_tokens = 77, memory_seq_rm [77, end)
+7.39.137.735 slot=16 task=2213 cached n_tokens = 45, memory_seq_rm [45, end)
+7.39.159.106 slot=17 task=2222 cached n_tokens = 11, memory_seq_rm [11, end)
+7.39.182.849 slot=18 task=2206 cached n_tokens = 91, memory_seq_rm [91, end)
+7.39.204.752 slot=19 task=2231 cached n_tokens = 27, memory_seq_rm [27, end)
+7.39.225.525 slot=20 task=2204 cached n_tokens = 85, memory_seq_rm [85, end)
+7.39.247.473 slot=21 task=2230 cached n_tokens = 21, memory_seq_rm [21, end)
+7.39.272.774 slot=22 task=2221 cached n_tokens = 43, memory_seq_rm [43, end)
+7.39.293.990 slot=23 task=2211 cached n_tokens = 3, memory_seq_rm [3, end)
+7.39.315.445 slot=24 task=2205 cached n_tokens = 91, memory_seq_rm [91, end)
+7.39.344.676 slot=25 task=2232 cached n_tokens = 27, memory_seq_rm [27, end)
+7.39.366.500 slot=26 task=2208 cached n_tokens = 45, memory_seq_rm [45, end)
+7.39.389.494 slot=27 task=2229 cached n_tokens = 3, memory_seq_rm [3, end)
+7.39.412.148 slot=28 task=2233 cached n_tokens = 14, memory_seq_rm [14, end)
+7.39.435.398 slot=29 task=2219 cached n_tokens = 21, memory_seq_rm [21, end)
+7.39.457.474 slot=30 task=2216 cached n_tokens = 16, memory_seq_rm [16, end)
+7.39.480.844 slot=31 task=2203 cached n_tokens = 91, memory_seq_rm [91, end)
+7.43.996.530 slot=1 task=2226 cached n_tokens = 72, memory_seq_rm [72, end)
+7.44.015.197 slot=2 task=2214 cached n_tokens = 73, memory_seq_rm [73, end)
+7.44.033.743 slot=3 task=2224 cached n_tokens = 85, memory_seq_rm [85, end)
+7.44.051.274 slot=4 task=2212 cached n_tokens = 75, memory_seq_rm [75, end)
+7.44.070.696 slot=5 task=2228 cached n_tokens = 109, memory_seq_rm [109, end)
+7.44.089.439 slot=6 task=2210 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.106.681 slot=7 task=2227 cached n_tokens = 85, memory_seq_rm [85, end)
+7.44.124.031 slot=8 task=2220 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.141.858 slot=9 task=2207 cached n_tokens = 91, memory_seq_rm [91, end)
+7.44.159.195 slot=10 task=2225 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.177.043 slot=11 task=2218 cached n_tokens = 107, memory_seq_rm [107, end)
+7.44.195.272 slot=12 task=2223 cached n_tokens = 85, memory_seq_rm [85, end)
+7.44.215.277 slot=13 task=2217 cached n_tokens = 107, memory_seq_rm [107, end)
+7.44.234.541 slot=14 task=2215 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.252.949 slot=16 task=2213 cached n_tokens = 109, memory_seq_rm [109, end)
+7.44.275.722 slot=17 task=2222 cached n_tokens = 75, memory_seq_rm [75, end)
+7.44.296.437 slot=19 task=2231 cached n_tokens = 91, memory_seq_rm [91, end)
+7.44.318.487 slot=21 task=2230 cached n_tokens = 85, memory_seq_rm [85, end)
+7.44.341.748 slot=22 task=2221 cached n_tokens = 107, memory_seq_rm [107, end)
+7.44.362.223 slot=23 task=2211 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.385.159 slot=25 task=2232 cached n_tokens = 91, memory_seq_rm [91, end)
+7.44.410.181 slot=26 task=2208 cached n_tokens = 109, memory_seq_rm [109, end)
+7.44.432.620 slot=27 task=2229 cached n_tokens = 67, memory_seq_rm [67, end)
+7.44.454.622 slot=28 task=2233 cached n_tokens = 78, memory_seq_rm [78, end)
+7.44.478.726 slot=29 task=2219 cached n_tokens = 85, memory_seq_rm [85, end)
+7.44.499.990 slot=30 task=2216 cached n_tokens = 80, memory_seq_rm [80, end)
+7.46.055.152 slot=0 task=2201 prompt eval time =    9462.78 ms /   100 tokens (   94.63 ms per token,    10.57 tokens per second)
+7.46.055.164 slot=0 task=2201 eval time =    2058.87 ms /     8 tokens (  294.12 ms per token,     3.40 tokens per second)
+7.46.055.342 slot=0 task=2201 stop processing: n_tokens = 107, truncated = 0
+7.46.056.060 slot=15 task=2202 prompt eval time =    9456.15 ms /    81 tokens (  116.74 ms per token,     8.57 tokens per second)
+7.46.056.070 slot=15 task=2202 eval time =    2059.74 ms /     8 tokens (  294.25 ms per token,     3.40 tokens per second)
+7.46.056.204 slot=15 task=2202 stop processing: n_tokens = 88, truncated = 0
+7.46.056.492 slot=18 task=2206 prompt eval time =    9445.83 ms /    95 tokens (   99.43 ms per token,    10.06 tokens per second)
+7.46.056.504 slot=18 task=2206 eval time =    2060.12 ms /     8 tokens (  294.30 ms per token,     3.40 tokens per second)
+7.46.056.676 slot=18 task=2206 stop processing: n_tokens = 102, truncated = 0
+7.46.056.862 slot=20 task=2204 prompt eval time =    9434.68 ms /    89 tokens (  106.01 ms per token,     9.43 tokens per second)
+7.46.056.872 slot=20 task=2204 eval time =    2060.45 ms /     8 tokens (  294.35 ms per token,     3.40 tokens per second)
+7.46.056.995 slot=20 task=2204 stop processing: n_tokens = 96, truncated = 0
+7.46.057.280 slot=24 task=2205 prompt eval time =    9422.27 ms /    95 tokens (   99.18 ms per token,    10.08 tokens per second)
+7.46.057.290 slot=24 task=2205 eval time =    2060.83 ms /     8 tokens (  294.40 ms per token,     3.40 tokens per second)
+7.46.057.429 slot=24 task=2205 stop processing: n_tokens = 102, truncated = 0
+7.46.057.817 slot=31 task=2203 prompt eval time =    9411.05 ms /    95 tokens (   99.06 ms per token,    10.09 tokens per second)
+7.46.057.829 slot=31 task=2203 eval time =    2061.32 ms /     8 tokens (  294.47 ms per token,     3.40 tokens per second)
+7.46.058.051 slot=31 task=2203 stop processing: n_tokens = 102, truncated = 0
+7.46.155.456 Vulkan0 compute buffer size =   150.74 MiB
+7.46.464.218 slot=1 task=2226 prompt eval time =    9964.76 ms /    76 tokens (  131.12 ms per token,     7.63 tokens per second)
+7.46.464.232 slot=1 task=2226 eval time =    1227.39 ms /     8 tokens (  175.34 ms per token,     5.70 tokens per second)
+7.46.464.422 slot=1 task=2226 stop processing: n_tokens = 83, truncated = 0
+7.46.464.511 slot=2 task=2214 prompt eval time =    9958.78 ms /    77 tokens (  129.33 ms per token,     7.73 tokens per second)
+7.46.464.522 slot=2 task=2214 eval time =    1227.65 ms /     8 tokens (  175.38 ms per token,     5.70 tokens per second)
+7.46.464.631 slot=2 task=2214 stop processing: n_tokens = 84, truncated = 0
+7.46.464.701 slot=3 task=2224 prompt eval time =    9951.24 ms /    89 tokens (  111.81 ms per token,     8.94 tokens per second)
+7.46.464.707 slot=3 task=2224 eval time =    1227.79 ms /     8 tokens (  175.40 ms per token,     5.70 tokens per second)
+7.46.464.810 slot=3 task=2224 stop processing: n_tokens = 96, truncated = 0
+7.46.464.872 slot=4 task=2212 prompt eval time =    9942.62 ms /    79 tokens (  125.86 ms per token,     7.95 tokens per second)
+7.46.464.878 slot=4 task=2212 eval time =    1227.91 ms /     8 tokens (  175.42 ms per token,     5.70 tokens per second)
+7.46.464.920 slot=4 task=2212 stop processing: n_tokens = 86, truncated = 0
+7.46.464.996 slot=5 task=2228 prompt eval time =    9933.45 ms /   113 tokens (   87.91 ms per token,    11.38 tokens per second)
+7.46.464.998 slot=5 task=2228 eval time =    1227.98 ms /     8 tokens (  175.43 ms per token,     5.70 tokens per second)
+7.46.465.065 slot=5 task=2228 stop processing: n_tokens = 120, truncated = 0
+7.46.465.156 slot=6 task=2210 prompt eval time =    9930.28 ms /    71 tokens (  139.86 ms per token,     7.15 tokens per second)
+7.46.465.160 slot=6 task=2210 eval time =    1228.07 ms /     8 tokens (  175.44 ms per token,     5.70 tokens per second)
+7.46.465.216 slot=6 task=2210 stop processing: n_tokens = 78, truncated = 0
+7.46.465.296 slot=7 task=2227 prompt eval time =    9921.21 ms /    89 tokens (  111.47 ms per token,     8.97 tokens per second)
+7.46.465.299 slot=7 task=2227 eval time =    1228.18 ms /     8 tokens (  175.45 ms per token,     5.70 tokens per second)
+7.46.465.354 slot=7 task=2227 stop processing: n_tokens = 96, truncated = 0
+7.46.465.579 slot=8 task=2220 prompt eval time =    9912.45 ms /    71 tokens (  139.61 ms per token,     7.16 tokens per second)
+7.46.465.582 slot=8 task=2220 eval time =    1228.42 ms /     8 tokens (  175.49 ms per token,     5.70 tokens per second)
+7.46.465.648 slot=8 task=2220 stop processing: n_tokens = 78, truncated = 0
+7.46.465.715 slot=9 task=2207 prompt eval time =    9898.49 ms /    95 tokens (  104.19 ms per token,     9.60 tokens per second)
+7.46.465.718 slot=9 task=2207 eval time =    1228.50 ms /     8 tokens (  175.50 ms per token,     5.70 tokens per second)
+7.46.465.787 slot=9 task=2207 stop processing: n_tokens = 102, truncated = 0
+7.46.465.847 slot=10 task=2225 prompt eval time =    9882.61 ms /    71 tokens (  139.19 ms per token,     7.18 tokens per second)
+7.46.465.850 slot=10 task=2225 eval time =    1228.57 ms /     8 tokens (  175.51 ms per token,     5.70 tokens per second)
+7.46.465.910 slot=10 task=2225 stop processing: n_tokens = 78, truncated = 0
+7.46.466.145 slot=11 task=2218 prompt eval time =    9874.83 ms /   111 tokens (   88.96 ms per token,    11.24 tokens per second)
+7.46.466.155 slot=11 task=2218 eval time =    1228.80 ms /     8 tokens (  175.54 ms per token,     5.70 tokens per second)
+7.46.466.295 slot=11 task=2218 stop processing: n_tokens = 118, truncated = 0
+7.46.466.369 slot=12 task=2223 prompt eval time =    9866.14 ms /    89 tokens (  110.86 ms per token,     9.02 tokens per second)
+7.46.466.393 slot=12 task=2223 eval time =    1228.99 ms /     8 tokens (  175.57 ms per token,     5.70 tokens per second)
+7.46.466.579 slot=12 task=2223 stop processing: n_tokens = 96, truncated = 0
+7.46.466.660 slot=13 task=2217 prompt eval time =    9857.68 ms /   111 tokens (   88.81 ms per token,    11.26 tokens per second)
+7.46.466.709 slot=13 task=2217 eval time =    1229.23 ms /     8 tokens (  175.60 ms per token,     5.69 tokens per second)
+7.46.466.823 slot=13 task=2217 stop processing: n_tokens = 118, truncated = 0
+7.46.466.957 slot=14 task=2215 prompt eval time =    9845.94 ms /    71 tokens (  138.68 ms per token,     7.21 tokens per second)
+7.46.466.997 slot=14 task=2215 eval time =    1229.47 ms /     8 tokens (  175.64 ms per token,     5.69 tokens per second)
+7.46.467.170 slot=14 task=2215 stop processing: n_tokens = 78, truncated = 0
+7.46.467.293 slot=16 task=2213 prompt eval time =    9819.89 ms /   113 tokens (   86.90 ms per token,    11.51 tokens per second)
+7.46.467.304 slot=16 task=2213 eval time =    1229.70 ms /     8 tokens (  175.67 ms per token,     5.69 tokens per second)
+7.46.467.454 slot=16 task=2213 stop processing: n_tokens = 120, truncated = 0
+7.46.467.536 slot=17 task=2222 prompt eval time =    9808.32 ms /    79 tokens (  124.16 ms per token,     8.05 tokens per second)
+7.46.467.545 slot=17 task=2222 eval time =    1229.91 ms /     8 tokens (  175.70 ms per token,     5.69 tokens per second)
+7.46.467.675 slot=17 task=2222 stop processing: n_tokens = 86, truncated = 0
+7.46.467.749 slot=19 task=2231 prompt eval time =    9783.07 ms /    95 tokens (  102.98 ms per token,     9.71 tokens per second)
+7.46.467.759 slot=19 task=2231 eval time =    1230.00 ms /     8 tokens (  175.71 ms per token,     5.69 tokens per second)
+7.46.467.936 slot=19 task=2231 stop processing: n_tokens = 102, truncated = 0
+7.46.468.071 slot=21 task=2230 prompt eval time =    9754.85 ms /    89 tokens (  109.61 ms per token,     9.12 tokens per second)
+7.46.468.081 slot=21 task=2230 eval time =    1230.21 ms /     8 tokens (  175.74 ms per token,     5.69 tokens per second)
+7.46.468.169 slot=21 task=2230 stop processing: n_tokens = 96, truncated = 0
+7.46.468.303 slot=22 task=2221 prompt eval time =    9744.12 ms /   111 tokens (   87.78 ms per token,    11.39 tokens per second)
+7.46.468.368 slot=22 task=2221 eval time =    1230.40 ms /     8 tokens (  175.77 ms per token,     5.69 tokens per second)
+7.46.468.569 slot=22 task=2221 stop processing: n_tokens = 118, truncated = 0
+7.46.468.671 slot=23 task=2211 prompt eval time =    9732.70 ms /    71 tokens (  137.08 ms per token,     7.29 tokens per second)
+7.46.468.692 slot=23 task=2211 eval time =    1230.72 ms /     8 tokens (  175.82 ms per token,     5.69 tokens per second)
+7.46.468.993 slot=23 task=2211 stop processing: n_tokens = 78, truncated = 0
+7.46.469.199 slot=25 task=2232 prompt eval time =    9701.70 ms /    95 tokens (  102.12 ms per token,     9.79 tokens per second)
+7.46.469.210 slot=25 task=2232 eval time =    1231.16 ms /     8 tokens (  175.88 ms per token,     5.69 tokens per second)
+7.46.469.326 slot=25 task=2232 stop processing: n_tokens = 102, truncated = 0
+7.46.469.477 slot=26 task=2208 prompt eval time =    9689.11 ms /   113 tokens (   85.74 ms per token,    11.66 tokens per second)
+7.46.469.536 slot=26 task=2208 eval time =    1231.39 ms /     8 tokens (  175.91 ms per token,     5.68 tokens per second)
+7.46.469.778 slot=26 task=2208 stop processing: n_tokens = 120, truncated = 0
+7.46.469.914 slot=27 task=2229 prompt eval time =    9677.10 ms /    71 tokens (  136.30 ms per token,     7.34 tokens per second)
+7.46.469.924 slot=27 task=2229 eval time =    1231.79 ms /     8 tokens (  175.97 ms per token,     5.68 tokens per second)
+7.46.469.994 slot=27 task=2229 stop processing: n_tokens = 78, truncated = 0
+7.46.470.059 slot=28 task=2233 prompt eval time =    9665.69 ms /    82 tokens (  117.87 ms per token,     8.48 tokens per second)
+7.46.470.062 slot=28 task=2233 eval time =    1231.89 ms /     8 tokens (  175.98 ms per token,     5.68 tokens per second)
+7.46.470.097 slot=28 task=2233 stop processing: n_tokens = 89, truncated = 0
+7.46.470.217 slot=29 task=2219 prompt eval time =    9654.01 ms /    89 tokens (  108.47 ms per token,     9.22 tokens per second)
+7.46.470.220 slot=29 task=2219 eval time =    1232.01 ms /     8 tokens (  176.00 ms per token,     5.68 tokens per second)
+7.46.470.251 slot=29 task=2219 stop processing: n_tokens = 96, truncated = 0
+7.46.470.374 slot=30 task=2216 prompt eval time =    9642.42 ms /    84 tokens (  114.79 ms per token,     8.71 tokens per second)
+7.46.470.379 slot=30 task=2216 eval time =    1232.10 ms /     8 tokens (  176.01 ms per token,     5.68 tokens per second)
+7.46.470.443 slot=30 task=2216 stop processing: n_tokens = 91, truncated = 0
+7.46.677.916 slot=26 task=2244 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.765.776 Vulkan0 compute buffer size =   150.74 MiB
+7.46.822.704 slot=0 task=2265 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.828.415 slot=1 task=2249 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.834.181 slot=2 task=2259 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.839.945 slot=3 task=2252 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.845.574 slot=4 task=2261 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.851.233 slot=5 task=2266 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.857.129 slot=6 task=2269 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.862.926 slot=7 task=2270 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.869.078 slot=8 task=2255 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.877.915 slot=9 task=2253 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.887.020 slot=10 task=2250 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.895.659 slot=11 task=2274 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.904.024 slot=12 task=2247 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.913.020 slot=13 task=2248 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.922.444 slot=14 task=2260 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.931.175 slot=15 task=2254 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.942.350 slot=16 task=2271 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.952.381 slot=17 task=2267 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.960.925 slot=18 task=2276 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.971.631 slot=19 task=2258 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.979.965 slot=20 task=2257 cached n_tokens = 0, memory_seq_rm [0, end)
+7.46.991.158 slot=21 task=2275 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.000.028 slot=22 task=2251 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.010.606 slot=23 task=2262 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.019.103 slot=24 task=2264 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.030.500 slot=25 task=2272 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.030.591 slot=26 task=2244 cached n_tokens = 28, memory_seq_rm [28, end)
+7.47.061.446 slot=27 task=2268 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.073.495 slot=28 task=2246 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.085.176 slot=29 task=2263 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.098.123 slot=30 task=2273 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.106.076 slot=31 task=2256 cached n_tokens = 0, memory_seq_rm [0, end)
+7.47.187.740 Vulkan0 compute buffer size =   150.74 MiB
+- Qwen4 lab: wide expert matvec batch=38
+- Qwen4 lab: wide expert matvec batch=29
+7.50.291.870 slot=0 task=2265 cached n_tokens = 45, memory_seq_rm [45, end)
+7.50.409.594 slot=1 task=2249 cached n_tokens = 21, memory_seq_rm [21, end)
+7.50.428.382 slot=2 task=2259 cached n_tokens = 3, memory_seq_rm [3, end)
+7.50.449.130 slot=3 task=2252 cached n_tokens = 11, memory_seq_rm [11, end)
+7.50.467.182 slot=4 task=2261 cached n_tokens = 3, memory_seq_rm [3, end)
+7.50.486.513 slot=5 task=2266 cached n_tokens = 21, memory_seq_rm [21, end)
+7.50.503.898 slot=6 task=2269 cached n_tokens = 27, memory_seq_rm [27, end)
+7.50.521.975 slot=7 task=2270 cached n_tokens = 15, memory_seq_rm [15, end)
+7.50.540.725 slot=8 task=2255 cached n_tokens = 43, memory_seq_rm [43, end)
+7.50.560.543 slot=9 task=2253 cached n_tokens = 27, memory_seq_rm [27, end)
+7.50.580.355 slot=10 task=2250 cached n_tokens = 15, memory_seq_rm [15, end)
+7.50.600.395 slot=11 task=2274 cached n_tokens = 53, memory_seq_rm [53, end)
+7.50.620.135 slot=12 task=2247 cached n_tokens = 6, memory_seq_rm [6, end)
+7.50.639.697 slot=13 task=2248 cached n_tokens = 21, memory_seq_rm [21, end)
+7.50.656.792 slot=14 task=2260 cached n_tokens = 57, memory_seq_rm [57, end)
+7.50.674.701 slot=15 task=2254 cached n_tokens = 23, memory_seq_rm [23, end)
+7.50.693.323 slot=16 task=2271 cached n_tokens = 52, memory_seq_rm [52, end)
+7.50.712.083 slot=17 task=2267 cached n_tokens = 16, memory_seq_rm [16, end)
+7.50.730.137 slot=18 task=2276 cached n_tokens = 62, memory_seq_rm [62, end)
+7.50.750.255 slot=19 task=2258 cached n_tokens = 44, memory_seq_rm [44, end)
+7.50.768.228 slot=20 task=2257 cached n_tokens = 47, memory_seq_rm [47, end)
+7.50.789.031 slot=21 task=2275 cached n_tokens = 10, memory_seq_rm [10, end)
+7.50.807.949 slot=22 task=2251 cached n_tokens = 50, memory_seq_rm [50, end)
+7.50.826.410 slot=23 task=2262 cached n_tokens = 62, memory_seq_rm [62, end)
+7.50.844.983 slot=24 task=2264 cached n_tokens = 46, memory_seq_rm [46, end)
+7.50.863.109 slot=25 task=2272 cached n_tokens = 20, memory_seq_rm [20, end)
+7.50.882.265 slot=26 task=2244 cached n_tokens = 92, memory_seq_rm [92, end)
+7.50.903.419 slot=27 task=2268 cached n_tokens = 62, memory_seq_rm [62, end)
+7.50.921.528 slot=28 task=2246 cached n_tokens = 4, memory_seq_rm [4, end)
+7.50.940.759 slot=29 task=2263 cached n_tokens = 54, memory_seq_rm [54, end)
+7.50.959.113 slot=30 task=2273 cached n_tokens = 29, memory_seq_rm [29, end)
+7.50.977.197 slot=31 task=2256 cached n_tokens = 63, memory_seq_rm [63, end)
+7.54.240.412 slot=0 task=2265 cached n_tokens = 109, memory_seq_rm [109, end)
+7.54.259.622 slot=1 task=2249 cached n_tokens = 85, memory_seq_rm [85, end)
+7.54.277.341 slot=2 task=2259 cached n_tokens = 67, memory_seq_rm [67, end)
+7.54.295.390 slot=3 task=2252 cached n_tokens = 75, memory_seq_rm [75, end)
+7.54.312.985 slot=4 task=2261 cached n_tokens = 67, memory_seq_rm [67, end)
+7.54.330.849 slot=5 task=2266 cached n_tokens = 85, memory_seq_rm [85, end)
+7.54.348.706 slot=6 task=2269 cached n_tokens = 91, memory_seq_rm [91, end)
+7.54.366.823 slot=7 task=2270 cached n_tokens = 79, memory_seq_rm [79, end)
+7.54.383.953 slot=8 task=2255 cached n_tokens = 107, memory_seq_rm [107, end)
+7.54.401.694 slot=9 task=2253 cached n_tokens = 91, memory_seq_rm [91, end)
+7.54.419.814 slot=10 task=2250 cached n_tokens = 79, memory_seq_rm [79, end)
+7.54.437.801 slot=12 task=2247 cached n_tokens = 70, memory_seq_rm [70, end)
+7.54.455.056 slot=13 task=2248 cached n_tokens = 85, memory_seq_rm [85, end)
+7.54.472.542 slot=15 task=2254 cached n_tokens = 87, memory_seq_rm [87, end)
+7.54.489.633 slot=17 task=2267 cached n_tokens = 80, memory_seq_rm [80, end)
+7.54.506.634 slot=20 task=2257 cached n_tokens = 111, memory_seq_rm [111, end)
+7.54.523.290 slot=21 task=2275 cached n_tokens = 74, memory_seq_rm [74, end)
+7.54.540.792 slot=25 task=2272 cached n_tokens = 84, memory_seq_rm [84, end)
+7.54.558.432 slot=28 task=2246 cached n_tokens = 68, memory_seq_rm [68, end)
+7.54.575.483 slot=30 task=2273 cached n_tokens = 93, memory_seq_rm [93, end)
+7.56.302.367 slot=11 task=2274 prompt eval time =    7352.49 ms /    57 tokens (  128.99 ms per token,     7.75 tokens per second)
+7.56.302.380 slot=11 task=2274 eval time =    2062.60 ms /     8 tokens (  294.66 ms per token,     3.39 tokens per second)
+7.56.302.601 slot=11 task=2274 stop processing: n_tokens = 64, truncated = 0
+7.56.302.894 slot=14 task=2260 prompt eval time =    7326.53 ms /    61 tokens (  120.11 ms per token,     8.33 tokens per second)
+7.56.302.906 slot=14 task=2260 eval time =    2063.07 ms /     8 tokens (  294.72 ms per token,     3.39 tokens per second)
+7.56.303.141 slot=14 task=2260 stop processing: n_tokens = 68, truncated = 0
+7.56.303.274 slot=16 task=2271 prompt eval time =    7308.46 ms /    56 tokens (  130.51 ms per token,     7.66 tokens per second)
+7.56.303.284 slot=16 task=2271 eval time =    2063.39 ms /     8 tokens (  294.77 ms per token,     3.39 tokens per second)
+7.56.303.416 slot=16 task=2271 stop processing: n_tokens = 63, truncated = 0
+7.56.303.598 slot=18 task=2276 prompt eval time =    7287.29 ms /    66 tokens (  110.41 ms per token,     9.06 tokens per second)
+7.56.303.609 slot=18 task=2276 eval time =    2063.66 ms /     8 tokens (  294.81 ms per token,     3.39 tokens per second)
+7.56.303.774 slot=18 task=2276 stop processing: n_tokens = 73, truncated = 0
+7.56.303.904 slot=19 task=2258 prompt eval time =    7278.77 ms /    48 tokens (  151.64 ms per token,     6.59 tokens per second)
+7.56.303.914 slot=19 task=2258 eval time =    2063.92 ms /     8 tokens (  294.85 ms per token,     3.39 tokens per second)
+7.56.304.072 slot=19 task=2258 stop processing: n_tokens = 55, truncated = 0
+7.56.304.286 slot=22 task=2251 prompt eval time =    7248.62 ms /    54 tokens (  134.23 ms per token,     7.45 tokens per second)
+7.56.304.296 slot=22 task=2251 eval time =    2064.25 ms /     8 tokens (  294.89 ms per token,     3.39 tokens per second)
+7.56.304.447 slot=22 task=2251 stop processing: n_tokens = 61, truncated = 0
+7.56.304.581 slot=23 task=2262 prompt eval time =    7239.79 ms /    66 tokens (  109.69 ms per token,     9.12 tokens per second)
+7.56.304.591 slot=23 task=2262 eval time =    2064.48 ms /     8 tokens (  294.93 ms per token,     3.39 tokens per second)
+7.56.304.710 slot=23 task=2262 stop processing: n_tokens = 73, truncated = 0
+7.56.304.840 slot=24 task=2264 prompt eval time =    7229.30 ms /    50 tokens (  144.59 ms per token,     6.92 tokens per second)
+7.56.304.851 slot=24 task=2264 eval time =    2064.69 ms /     8 tokens (  294.96 ms per token,     3.39 tokens per second)
+7.56.305.000 slot=24 task=2264 stop processing: n_tokens = 57, truncated = 0
+7.56.305.140 slot=26 task=2244 prompt eval time =    7576.63 ms /    96 tokens (   78.92 ms per token,    12.67 tokens per second)
+7.56.305.150 slot=26 task=2244 eval time =    2064.94 ms /     8 tokens (  294.99 ms per token,     3.39 tokens per second)
+7.56.305.274 slot=26 task=2244 stop processing: n_tokens = 103, truncated = 0
+7.56.305.416 slot=27 task=2268 prompt eval time =    7190.38 ms /    66 tokens (  108.95 ms per token,     9.18 tokens per second)
+7.56.305.427 slot=27 task=2268 eval time =    2065.17 ms /     8 tokens (  295.02 ms per token,     3.39 tokens per second)
+7.56.305.614 slot=27 task=2268 stop processing: n_tokens = 73, truncated = 0
+7.56.305.738 slot=29 task=2263 prompt eval time =    7166.55 ms /    58 tokens (  123.56 ms per token,     8.09 tokens per second)
+7.56.305.768 slot=29 task=2263 eval time =    2065.44 ms /     8 tokens (  295.06 ms per token,     3.39 tokens per second)
+7.56.305.896 slot=29 task=2263 stop processing: n_tokens = 65, truncated = 0
+7.56.306.049 slot=31 task=2256 prompt eval time =    7141.96 ms /    67 tokens (  106.60 ms per token,     9.38 tokens per second)
+7.56.306.058 slot=31 task=2256 eval time =    2065.71 ms /     8 tokens (  295.10 ms per token,     3.39 tokens per second)
+7.56.306.167 slot=31 task=2256 stop processing: n_tokens = 74, truncated = 0
+7.56.392.968 Vulkan0 compute buffer size =   150.74 MiB
+7.56.783.275 slot=0 task=2265 prompt eval time =    8653.44 ms /   113 tokens (   76.58 ms per token,    13.06 tokens per second)
+7.56.783.287 slot=0 task=2265 eval time =    1312.13 ms /     8 tokens (  187.45 ms per token,     5.33 tokens per second)
+7.56.783.408 slot=0 task=2265 stop processing: n_tokens = 120, truncated = 0
+7.56.783.484 slot=1 task=2249 prompt eval time =    8648.21 ms /    89 tokens (   97.17 ms per token,    10.29 tokens per second)
+7.56.783.492 slot=1 task=2249 eval time =    1312.30 ms /     8 tokens (  187.47 ms per token,     5.33 tokens per second)
+7.56.783.581 slot=1 task=2249 stop processing: n_tokens = 96, truncated = 0
+7.56.783.645 slot=2 task=2259 prompt eval time =    8642.54 ms /    71 tokens (  121.73 ms per token,     8.22 tokens per second)
+7.56.783.653 slot=2 task=2259 eval time =    1312.42 ms /     8 tokens (  187.49 ms per token,     5.33 tokens per second)
+7.56.783.734 slot=2 task=2259 stop processing: n_tokens = 78, truncated = 0
+7.56.783.796 slot=3 task=2252 prompt eval time =    8636.83 ms /    79 tokens (  109.33 ms per token,     9.15 tokens per second)
+7.56.783.801 slot=3 task=2252 eval time =    1312.52 ms /     8 tokens (  187.50 ms per token,     5.33 tokens per second)
+7.56.783.874 slot=3 task=2252 stop processing: n_tokens = 86, truncated = 0
+7.56.783.935 slot=4 task=2261 prompt eval time =    8631.10 ms /    71 tokens (  121.56 ms per token,     8.23 tokens per second)
+7.56.783.944 slot=4 task=2261 eval time =    1312.62 ms /     8 tokens (  187.52 ms per token,     5.33 tokens per second)
+7.56.784.003 slot=4 task=2261 stop processing: n_tokens = 78, truncated = 0
+7.56.784.077 slot=5 task=2266 prompt eval time =    8625.50 ms /    89 tokens (   96.92 ms per token,    10.32 tokens per second)
+7.56.784.083 slot=5 task=2266 eval time =    1312.71 ms /     8 tokens (  187.53 ms per token,     5.33 tokens per second)
+7.56.784.264 slot=5 task=2266 stop processing: n_tokens = 96, truncated = 0
+7.56.784.347 slot=6 task=2269 prompt eval time =    8619.89 ms /    95 tokens (   90.74 ms per token,    11.02 tokens per second)
+7.56.784.357 slot=6 task=2269 eval time =    1312.94 ms /     8 tokens (  187.56 ms per token,     5.33 tokens per second)
+7.56.784.480 slot=6 task=2269 stop processing: n_tokens = 102, truncated = 0
+7.56.784.557 slot=7 task=2270 prompt eval time =    8614.06 ms /    83 tokens (  103.78 ms per token,     9.64 tokens per second)
+7.56.784.563 slot=7 task=2270 eval time =    1313.10 ms /     8 tokens (  187.59 ms per token,     5.33 tokens per second)
+7.56.784.633 slot=7 task=2270 stop processing: n_tokens = 90, truncated = 0
+7.56.784.731 slot=8 task=2255 prompt eval time =    8608.23 ms /   111 tokens (   77.55 ms per token,    12.89 tokens per second)
+7.56.784.741 slot=8 task=2255 eval time =    1313.23 ms /     8 tokens (  187.60 ms per token,     5.33 tokens per second)
+7.56.784.860 slot=8 task=2255 stop processing: n_tokens = 118, truncated = 0
+7.56.784.937 slot=9 task=2253 prompt eval time =    8602.21 ms /    95 tokens (   90.55 ms per token,    11.04 tokens per second)
+7.56.784.947 slot=9 task=2253 eval time =    1313.39 ms /     8 tokens (  187.63 ms per token,     5.33 tokens per second)
+7.56.785.121 slot=9 task=2253 stop processing: n_tokens = 102, truncated = 0
+7.56.785.211 slot=10 task=2250 prompt eval time =    8593.40 ms /    83 tokens (  103.53 ms per token,     9.66 tokens per second)
+7.56.785.222 slot=10 task=2250 eval time =    1313.62 ms /     8 tokens (  187.66 ms per token,     5.33 tokens per second)
+7.56.785.343 slot=10 task=2250 stop processing: n_tokens = 90, truncated = 0
+7.56.785.416 slot=12 task=2247 prompt eval time =    8575.68 ms /    74 tokens (  115.89 ms per token,     8.63 tokens per second)
+7.56.785.425 slot=12 task=2247 eval time =    1313.74 ms /     8 tokens (  187.68 ms per token,     5.33 tokens per second)
+7.56.785.523 slot=12 task=2247 stop processing: n_tokens = 81, truncated = 0
+7.56.785.599 slot=13 task=2248 prompt eval time =    8567.36 ms /    89 tokens (   96.26 ms per token,    10.39 tokens per second)
+7.56.785.608 slot=13 task=2248 eval time =    1313.86 ms /     8 tokens (  187.69 ms per token,     5.33 tokens per second)
+7.56.785.699 slot=13 task=2248 stop processing: n_tokens = 96, truncated = 0
+7.56.785.768 slot=15 task=2254 prompt eval time =    8549.11 ms /    91 tokens (   93.95 ms per token,    10.64 tokens per second)
+7.56.785.778 slot=15 task=2254 eval time =    1313.95 ms /     8 tokens (  187.71 ms per token,     5.33 tokens per second)
+7.56.785.886 slot=15 task=2254 stop processing: n_tokens = 98, truncated = 0
+7.56.785.959 slot=17 task=2267 prompt eval time =    8529.28 ms /    84 tokens (  101.54 ms per token,     9.85 tokens per second)
+7.56.786.038 slot=17 task=2267 eval time =    1314.05 ms /     8 tokens (  187.72 ms per token,     5.33 tokens per second)
+7.56.786.177 slot=17 task=2267 stop processing: n_tokens = 91, truncated = 0
+7.56.786.258 slot=20 task=2257 prompt eval time =    8500.15 ms /   115 tokens (   73.91 ms per token,    13.53 tokens per second)
+7.56.786.282 slot=20 task=2257 eval time =    1314.21 ms /     8 tokens (  187.74 ms per token,     5.33 tokens per second)
+7.56.786.393 slot=20 task=2257 stop processing: n_tokens = 122, truncated = 0
+7.56.786.501 slot=21 task=2275 prompt eval time =    8491.84 ms /    78 tokens (  108.87 ms per token,     9.19 tokens per second)
+7.56.786.512 slot=21 task=2275 eval time =    1314.41 ms /     8 tokens (  187.77 ms per token,     5.33 tokens per second)
+7.56.786.576 slot=21 task=2275 stop processing: n_tokens = 85, truncated = 0
+7.56.786.650 slot=25 task=2272 prompt eval time =    8452.91 ms /    88 tokens (   96.06 ms per token,    10.41 tokens per second)
+7.56.786.679 slot=25 task=2272 eval time =    1314.38 ms /     8 tokens (  187.77 ms per token,     5.33 tokens per second)
+7.56.786.929 slot=25 task=2272 stop processing: n_tokens = 95, truncated = 0
+7.56.787.022 slot=28 task=2246 prompt eval time =    8410.68 ms /    72 tokens (  116.81 ms per token,     8.56 tokens per second)
+7.56.787.067 slot=28 task=2246 eval time =    1314.61 ms /     8 tokens (  187.80 ms per token,     5.32 tokens per second)
+7.56.787.170 slot=28 task=2246 stop processing: n_tokens = 79, truncated = 0
+7.56.787.318 slot=30 task=2273 prompt eval time =    8387.04 ms /    97 tokens (   86.46 ms per token,    11.57 tokens per second)
+7.56.787.330 slot=30 task=2273 eval time =    1314.82 ms /     8 tokens (  187.83 ms per token,     5.32 tokens per second)
+7.56.787.367 slot=30 task=2273 stop processing: n_tokens = 104, truncated = 0
+7.56.941.523 slot=28 task=2287 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.026.156 Vulkan0 compute buffer size =   150.74 MiB
+7.57.100.219 slot=0 task=2292 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.106.860 slot=1 task=2312 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.113.136 slot=2 task=2314 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.119.193 slot=3 task=2303 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.125.149 slot=4 task=2295 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.131.427 slot=5 task=2289 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.137.408 slot=6 task=2294 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.143.292 slot=7 task=2296 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.149.374 slot=8 task=2317 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.155.234 slot=9 task=2293 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.160.973 slot=10 task=2309 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.163.828 slot=11 task=2310 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.169.505 slot=12 task=2307 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.175.513 slot=13 task=2299 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.178.426 slot=14 task=2297 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.184.297 slot=15 task=2311 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.187.696 slot=16 task=2302 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.193.468 slot=17 task=2315 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.196.318 slot=18 task=2305 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.199.073 slot=19 task=2313 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.204.364 slot=20 task=2316 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.209.713 slot=21 task=2306 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.212.457 slot=22 task=2290 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.215.246 slot=23 task=2304 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.217.997 slot=24 task=2291 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.223.614 slot=25 task=2301 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.229.148 slot=26 task=2298 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.232.203 slot=27 task=2318 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.232.294 slot=28 task=2287 cached n_tokens = 49, memory_seq_rm [49, end)
+7.57.254.495 slot=29 task=2300 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.260.478 slot=30 task=2308 cached n_tokens = 0, memory_seq_rm [0, end)
+7.57.354.950 Vulkan0 compute buffer size =   150.74 MiB
+8.00.642.366 slot=0 task=2292 cached n_tokens = 54, memory_seq_rm [54, end)
+8.00.661.544 slot=1 task=2312 cached n_tokens = 24, memory_seq_rm [24, end)
+8.00.679.615 slot=2 task=2314 cached n_tokens = 36, memory_seq_rm [36, end)
+8.00.699.598 slot=3 task=2303 cached n_tokens = 8, memory_seq_rm [8, end)
+8.00.718.082 slot=4 task=2295 cached n_tokens = 58, memory_seq_rm [58, end)
+8.00.735.923 slot=5 task=2289 cached n_tokens = 64, memory_seq_rm [64, end)
+8.00.753.695 slot=6 task=2294 cached n_tokens = 5, memory_seq_rm [5, end)
+8.00.770.786 slot=7 task=2296 cached n_tokens = 26, memory_seq_rm [26, end)
+8.00.788.391 slot=8 task=2317 cached n_tokens = 55, memory_seq_rm [55, end)
+8.00.804.834 slot=9 task=2293 cached n_tokens = 57, memory_seq_rm [57, end)
+8.00.822.822 slot=10 task=2309 cached n_tokens = 7, memory_seq_rm [7, end)
+8.00.841.385 slot=11 task=2310 cached n_tokens = 9, memory_seq_rm [9, end)
+8.00.860.080 slot=12 task=2307 cached n_tokens = 3, memory_seq_rm [3, end)
+8.00.878.490 slot=13 task=2299 cached n_tokens = 38, memory_seq_rm [38, end)
+8.00.897.381 slot=14 task=2297 cached n_tokens = 10, memory_seq_rm [10, end)
+8.00.916.540 slot=15 task=2311 cached n_tokens = 45, memory_seq_rm [45, end)
+8.00.935.391 slot=16 task=2302 cached n_tokens = 17, memory_seq_rm [17, end)
+8.00.953.930 slot=17 task=2315 cached n_tokens = 37, memory_seq_rm [37, end)
+8.00.972.292 slot=18 task=2305 cached n_tokens = 31, memory_seq_rm [31, end)
+8.00.990.668 slot=19 task=2313 cached n_tokens = 44, memory_seq_rm [44, end)
+8.01.008.862 slot=20 task=2316 cached n_tokens = 43, memory_seq_rm [43, end)
+8.01.026.387 slot=21 task=2306 cached n_tokens = 4, memory_seq_rm [4, end)
+8.01.042.968 slot=22 task=2290 cached n_tokens = 53, memory_seq_rm [53, end)
+8.01.060.513 slot=23 task=2304 cached n_tokens = 46, memory_seq_rm [46, end)
+8.01.078.057 slot=24 task=2291 cached n_tokens = 46, memory_seq_rm [46, end)
+8.01.100.980 slot=25 task=2301 cached n_tokens = 52, memory_seq_rm [52, end)
+8.01.119.304 slot=26 task=2298 cached n_tokens = 43, memory_seq_rm [43, end)
+8.01.138.112 slot=27 task=2318 cached n_tokens = 39, memory_seq_rm [39, end)
+8.01.156.902 slot=29 task=2300 cached n_tokens = 57, memory_seq_rm [57, end)
+8.01.174.871 slot=30 task=2308 cached n_tokens = 49, memory_seq_rm [49, end)
+8.04.192.416 slot=0 task=2292 cached n_tokens = 118, memory_seq_rm [118, end)
+8.04.211.720 slot=1 task=2312 cached n_tokens = 88, memory_seq_rm [88, end)
+8.04.228.854 slot=2 task=2314 cached n_tokens = 100, memory_seq_rm [100, end)
+8.04.246.976 slot=3 task=2303 cached n_tokens = 72, memory_seq_rm [72, end)
+8.04.263.617 slot=6 task=2294 cached n_tokens = 69, memory_seq_rm [69, end)
+8.04.281.445 slot=7 task=2296 cached n_tokens = 90, memory_seq_rm [90, end)
+8.04.298.899 slot=9 task=2293 cached n_tokens = 121, memory_seq_rm [121, end)
+8.04.315.739 slot=10 task=2309 cached n_tokens = 71, memory_seq_rm [71, end)
+8.04.333.035 slot=11 task=2310 cached n_tokens = 73, memory_seq_rm [73, end)
+8.04.350.824 slot=12 task=2307 cached n_tokens = 67, memory_seq_rm [67, end)
+8.04.368.096 slot=13 task=2299 cached n_tokens = 102, memory_seq_rm [102, end)
+8.04.386.051 slot=14 task=2297 cached n_tokens = 74, memory_seq_rm [74, end)
+8.04.403.774 slot=15 task=2311 cached n_tokens = 109, memory_seq_rm [109, end)
+8.04.422.409 slot=16 task=2302 cached n_tokens = 81, memory_seq_rm [81, end)
+8.04.443.097 slot=17 task=2315 cached n_tokens = 101, memory_seq_rm [101, end)
+8.04.460.217 slot=18 task=2305 cached n_tokens = 95, memory_seq_rm [95, end)
+8.04.479.785 slot=21 task=2306 cached n_tokens = 68, memory_seq_rm [68, end)
+8.05.679.138 slot=28 task=2287 prompt eval time =    3708.04 ms /    53 tokens (   69.96 ms per token,    14.29 tokens per second)
+8.05.679.151 slot=28 task=2287 eval time =    5036.73 ms /     8 tokens (  719.53 ms per token,     1.39 tokens per second)
+8.05.679.345 slot=28 task=2287 stop processing: n_tokens = 60, truncated = 0
+8.05.764.597 Vulkan0 compute buffer size =   150.74 MiB
+8.05.940.114 slot=4 task=2295 prompt eval time =    7072.27 ms /    62 tokens (  114.07 ms per token,     8.77 tokens per second)
+8.05.940.125 slot=4 task=2295 eval time =    1748.39 ms /     8 tokens (  249.77 ms per token,     4.00 tokens per second)
+8.05.940.315 slot=4 task=2295 stop processing: n_tokens = 69, truncated = 0
+8.05.940.468 slot=5 task=2289 prompt eval time =    7066.38 ms /    68 tokens (  103.92 ms per token,     9.62 tokens per second)
+8.05.940.477 slot=5 task=2289 eval time =    1748.70 ms /     8 tokens (  249.81 ms per token,     4.00 tokens per second)
+8.05.940.617 slot=5 task=2289 stop processing: n_tokens = 75, truncated = 0
+8.05.940.870 slot=8 task=2317 prompt eval time =    7048.27 ms /    59 tokens (  119.46 ms per token,     8.37 tokens per second)
+8.05.940.880 slot=8 task=2317 eval time =    1749.05 ms /     8 tokens (  249.86 ms per token,     4.00 tokens per second)
+8.05.941.011 slot=8 task=2317 stop processing: n_tokens = 66, truncated = 0
+8.05.941.645 slot=19 task=2313 prompt eval time =    6995.33 ms /    48 tokens (  145.74 ms per token,     6.86 tokens per second)
+8.05.941.656 slot=19 task=2313 eval time =    1749.77 ms /     8 tokens (  249.97 ms per token,     4.00 tokens per second)
+8.05.941.776 slot=19 task=2313 stop processing: n_tokens = 55, truncated = 0
+8.05.941.919 slot=20 task=2316 prompt eval time =    6992.62 ms /    47 tokens (  148.78 ms per token,     6.72 tokens per second)
+8.05.941.929 slot=20 task=2316 eval time =    1750.00 ms /     8 tokens (  250.00 ms per token,     4.00 tokens per second)
+8.05.942.052 slot=20 task=2316 stop processing: n_tokens = 54, truncated = 0
+8.05.942.261 slot=22 task=2290 prompt eval time =    6982.02 ms /    57 tokens (  122.49 ms per token,     8.16 tokens per second)
+8.05.942.303 slot=22 task=2290 eval time =    1750.29 ms /     8 tokens (  250.04 ms per token,     4.00 tokens per second)
+8.05.942.559 slot=22 task=2290 stop processing: n_tokens = 64, truncated = 0
+8.05.942.671 slot=23 task=2304 prompt eval time =    6979.35 ms /    50 tokens (  139.59 ms per token,     7.16 tokens per second)
+8.05.942.720 slot=23 task=2304 eval time =    1750.64 ms /     8 tokens (  250.09 ms per token,     4.00 tokens per second)
+8.05.942.877 slot=23 task=2304 stop processing: n_tokens = 57, truncated = 0
+8.05.943.000 slot=24 task=2291 prompt eval time =    6976.61 ms /    50 tokens (  139.53 ms per token,     7.17 tokens per second)
+8.05.943.009 slot=24 task=2291 eval time =    1750.92 ms /     8 tokens (  250.13 ms per token,     4.00 tokens per second)
+8.05.943.116 slot=24 task=2291 stop processing: n_tokens = 57, truncated = 0
+8.05.943.264 slot=25 task=2301 prompt eval time =    6973.92 ms /    56 tokens (  124.53 ms per token,     8.03 tokens per second)
+8.05.943.282 slot=25 task=2301 eval time =    1751.13 ms /     8 tokens (  250.16 ms per token,     4.00 tokens per second)
+8.05.943.425 slot=25 task=2301 stop processing: n_tokens = 63, truncated = 0
+8.05.943.501 slot=26 task=2298 prompt eval time =    6968.33 ms /    47 tokens (  148.26 ms per token,     6.74 tokens per second)
+8.05.943.510 slot=26 task=2298 eval time =    1751.32 ms /     8 tokens (  250.19 ms per token,     4.00 tokens per second)
+8.05.943.633 slot=26 task=2298 stop processing: n_tokens = 54, truncated = 0
+8.05.943.750 slot=27 task=2318 prompt eval time =    6962.83 ms /    43 tokens (  161.93 ms per token,     6.18 tokens per second)
+8.05.943.760 slot=27 task=2318 eval time =    1751.52 ms /     8 tokens (  250.22 ms per token,     4.00 tokens per second)
+8.05.943.938 slot=27 task=2318 stop processing: n_tokens = 50, truncated = 0
+8.05.944.116 slot=29 task=2300 prompt eval time =    6940.47 ms /    61 tokens (  113.78 ms per token,     8.79 tokens per second)
+8.05.944.157 slot=29 task=2300 eval time =    1751.78 ms /     8 tokens (  250.25 ms per token,     4.00 tokens per second)
+8.05.944.261 slot=29 task=2300 stop processing: n_tokens = 68, truncated = 0
+8.05.944.385 slot=30 task=2308 prompt eval time =    6937.64 ms /    53 tokens (  130.90 ms per token,     7.64 tokens per second)
+8.05.944.407 slot=30 task=2308 eval time =    1752.00 ms /     8 tokens (  250.29 ms per token,     4.00 tokens per second)
+8.05.944.520 slot=30 task=2308 stop processing: n_tokens = 60, truncated = 0
+8.06.032.518 Vulkan0 compute buffer size =   150.74 MiB
+8.06.238.880 slot=0 task=2292 prompt eval time =    7924.48 ms /   122 tokens (   64.95 ms per token,    15.40 tokens per second)
+8.06.238.893 slot=0 task=2292 eval time =    1220.12 ms /     8 tokens (  174.30 ms per token,     5.74 tokens per second)
+8.06.239.037 slot=0 task=2292 stop processing: n_tokens = 129, truncated = 0
+8.06.239.137 slot=1 task=2312 prompt eval time =    7918.25 ms /    92 tokens (   86.07 ms per token,    11.62 tokens per second)
+8.06.239.146 slot=1 task=2312 eval time =    1220.33 ms /     8 tokens (  174.33 ms per token,     5.74 tokens per second)
+8.06.239.256 slot=1 task=2312 stop processing: n_tokens = 99, truncated = 0
+8.06.239.361 slot=2 task=2314 prompt eval time =    7911.74 ms /   104 tokens (   76.07 ms per token,    13.15 tokens per second)
+8.06.239.371 slot=2 task=2314 eval time =    1220.50 ms /     8 tokens (  174.36 ms per token,     5.74 tokens per second)
+8.06.239.463 slot=2 task=2314 stop processing: n_tokens = 111, truncated = 0
+8.06.239.555 slot=3 task=2303 prompt eval time =    7905.53 ms /    76 tokens (  104.02 ms per token,     9.61 tokens per second)
+8.06.239.563 slot=3 task=2303 eval time =    1220.64 ms /     8 tokens (  174.38 ms per token,     5.73 tokens per second)
+8.06.239.637 slot=3 task=2303 stop processing: n_tokens = 83, truncated = 0
+8.06.239.733 slot=6 task=2294 prompt eval time =    7887.36 ms /    73 tokens (  108.05 ms per token,     9.26 tokens per second)
+8.06.239.742 slot=6 task=2294 eval time =    1220.67 ms /     8 tokens (  174.38 ms per token,     5.73 tokens per second)
+8.06.239.814 slot=6 task=2294 stop processing: n_tokens = 80, truncated = 0
+8.06.239.915 slot=7 task=2296 prompt eval time =    7881.43 ms /    94 tokens (   83.85 ms per token,    11.93 tokens per second)
+8.06.239.918 slot=7 task=2296 eval time =    1220.80 ms /     8 tokens (  174.40 ms per token,     5.73 tokens per second)
+8.06.239.998 slot=7 task=2296 stop processing: n_tokens = 101, truncated = 0
+8.06.240.143 slot=9 task=2293 prompt eval time =    7869.52 ms /   125 tokens (   62.96 ms per token,    15.88 tokens per second)
+8.06.240.155 slot=9 task=2293 eval time =    1220.93 ms /     8 tokens (  174.42 ms per token,     5.73 tokens per second)
+8.06.240.291 slot=9 task=2293 stop processing: n_tokens = 132, truncated = 0
+8.06.240.380 slot=10 task=2309 prompt eval time =    7863.76 ms /    75 tokens (  104.85 ms per token,     9.54 tokens per second)
+8.06.240.406 slot=10 task=2309 eval time =    1221.11 ms /     8 tokens (  174.44 ms per token,     5.73 tokens per second)
+8.06.240.593 slot=10 task=2309 stop processing: n_tokens = 82, truncated = 0
+8.06.240.718 slot=11 task=2310 prompt eval time =    7858.07 ms /    77 tokens (  102.05 ms per token,     9.80 tokens per second)
+8.06.240.729 slot=11 task=2310 eval time =    1221.40 ms /     8 tokens (  174.49 ms per token,     5.73 tokens per second)
+8.06.240.805 slot=11 task=2310 stop processing: n_tokens = 84, truncated = 0
+8.06.240.902 slot=12 task=2307 prompt eval time =    7855.31 ms /    71 tokens (  110.64 ms per token,     9.04 tokens per second)
+8.06.240.913 slot=12 task=2307 eval time =    1221.54 ms /     8 tokens (  174.51 ms per token,     5.73 tokens per second)
+8.06.241.015 slot=12 task=2307 stop processing: n_tokens = 78, truncated = 0
+8.06.241.111 slot=13 task=2299 prompt eval time =    7849.67 ms /   106 tokens (   74.05 ms per token,    13.50 tokens per second)
+8.06.241.115 slot=13 task=2299 eval time =    1221.70 ms /     8 tokens (  174.53 ms per token,     5.73 tokens per second)
+8.06.241.235 slot=13 task=2299 stop processing: n_tokens = 113, truncated = 0
+8.06.241.330 slot=14 task=2297 prompt eval time =    7843.69 ms /    78 tokens (  100.56 ms per token,     9.94 tokens per second)
+8.06.241.341 slot=14 task=2297 eval time =    1221.87 ms /     8 tokens (  174.55 ms per token,     5.73 tokens per second)
+8.06.241.407 slot=14 task=2297 stop processing: n_tokens = 85, truncated = 0
+8.06.241.560 slot=15 task=2311 prompt eval time =    7840.85 ms /   113 tokens (   69.39 ms per token,    14.41 tokens per second)
+8.06.241.570 slot=15 task=2311 eval time =    1222.06 ms /     8 tokens (  174.58 ms per token,     5.73 tokens per second)
+8.06.241.639 slot=15 task=2311 stop processing: n_tokens = 120, truncated = 0
+8.06.241.720 slot=16 task=2302 prompt eval time =    7834.97 ms /    85 tokens (   92.18 ms per token,    10.85 tokens per second)
+8.06.241.724 slot=16 task=2302 eval time =    1222.17 ms /     8 tokens (  174.60 ms per token,     5.73 tokens per second)
+8.06.241.777 slot=16 task=2302 stop processing: n_tokens = 92, truncated = 0
+8.06.241.849 slot=17 task=2315 prompt eval time =    7831.67 ms /   105 tokens (   74.59 ms per token,    13.41 tokens per second)
+8.06.241.853 slot=17 task=2315 eval time =    1222.25 ms /     8 tokens (  174.61 ms per token,     5.73 tokens per second)
+8.06.241.896 slot=17 task=2315 stop processing: n_tokens = 112, truncated = 0
+8.06.241.980 slot=18 task=2305 prompt eval time =    7825.93 ms /    99 tokens (   79.05 ms per token,    12.65 tokens per second)
+8.06.241.989 slot=18 task=2305 eval time =    1222.33 ms /     8 tokens (  174.62 ms per token,     5.73 tokens per second)
+8.06.242.030 slot=18 task=2305 stop processing: n_tokens = 106, truncated = 0
+8.06.242.096 slot=21 task=2306 prompt eval time =    7815.15 ms /    72 tokens (  108.54 ms per token,     9.21 tokens per second)
+8.06.242.099 slot=21 task=2306 eval time =    1222.32 ms /     8 tokens (  174.62 ms per token,     5.73 tokens per second)
+8.06.242.127 slot=21 task=2306 stop processing: n_tokens = 79, truncated = 0

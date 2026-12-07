@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "tested": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      32,
+      0
+    ],
+    [
+      32,
+      1
+    ],
+    [
+      36,
+      0
+    ],
+    [
+      36,
+      1
+    ]
+  ],
+  "log": "direct-store.log",
+  "sha256": {
+    "ggml-base.dll": "e3dc504f6a7651fbcf43b5abb6faa5f1f8655e360d4ccc129878beb389ccf58f",
+    "ggml-vulkan.dll": "5736ba4000e405f7d75c550c78df98fbcb9d527eeb52c133c882ce623c822bf1",
+    "llama.dll": "1756c587beec889db5e3bf616e0272ee027b079fa179dce3bfb9837470282aca",
+    "check-direct-store.exe": "c1723f61056663fe80f622dd6c653c6a9de931f8d67921e3d5e791950431923a"
+  }
+}

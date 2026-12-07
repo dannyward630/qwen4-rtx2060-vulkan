@@ -1,0 +1,271 @@
+--- a/ggml/src/ggml-vulkan/ggml-vulkan-types.h
++++ b/ggml/src/ggml-vulkan/ggml-vulkan-types.h
+@@ -1043,6 +1043,7 @@
+     vk_pipeline pipeline_lightning_indexer_f32[GGML_TYPE_COUNT];
+     // [size_idx][kda][replay] where size_idx: 0=d16, 1=d32, 2=d64, 3=d128
+     vk_pipeline pipeline_gated_delta_net[4][2][2];
++    vk_pipeline pipeline_qwen_gdn_f16[2];
+     vk_pipeline pipeline_gated_delta_net_cm[2];
+     vk_pipeline pipeline_gated_delta_net_cm_v32[2];
+     vk_pipeline pipeline_gated_delta_net_cm_v128[2];
+--- a/ggml/src/ggml-vulkan/ggml-vulkan.cpp
++++ b/ggml/src/ggml-vulkan/ggml-vulkan.cpp
+@@ -1,3 +1,4 @@
++#include "qwen-gdn-f16-spv.hpp"
+ #include "ggml-vulkan-common.h"
+ 
+ #define GGML_COMMON_DECL_CPP
+@@ -4465,6 +4466,20 @@
+             const uint32_t cols_per_wg = gdn_subgroup_size / lanes_per_column;
+             const std::array<uint32_t, 3> wg_denoms = {1u, 1u, cols_per_wg};
+ 
++            if (S_V == 128u && device->fp16 &&
++                device->architecture == vk_device_architecture::NVIDIA_TURING) {
++                const void * raw = use_clustered_reduce ? qwen_gdn_f16_cluster :
++                    (use_subgroup_reduce ? qwen_gdn_f16_warp : qwen_gdn_f16_shared);
++                const size_t length = use_clustered_reduce ? sizeof(qwen_gdn_f16_cluster) :
++                    (use_subgroup_reduce ? sizeof(qwen_gdn_f16_warp) : sizeof(qwen_gdn_f16_shared));
++                for (uint32_t kda = 0; kda < 2; ++kda) {
++                    ggml_vk_create_pipeline(device, device->pipeline_qwen_gdn_f16[kda],
++                        kda ? "qwen_gdn_f16_state_kda" : "qwen_gdn_f16_state", length, raw, "main",
++                        11, sizeof(vk_op_gated_delta_net_push_constants), wg_denoms,
++                        {S_V, kda, gdn_subgroup_size, lanes_per_column, uint32_t(gdn_packed_rows), 0u},
++                        1, true, use_subgroup_ops, gdn_subgroup_size);
++                }
++            }
+             for (uint32_t kda = 0; kda < 2; kda++) {
+                 for (uint32_t rep = 0; rep < 2; rep++) {
+                     const std::string name = std::string(gdn_names[si][kda]) + (rep ? "_rep" : "");
+@@ -9188,7 +9203,7 @@
+     const bool shape = (weights->ne[0] == 2048 && weights->ne[1] == 512) ||
+                        (weights->ne[0] == 512 && weights->ne[1] == 2048);
+     return enabled && quant && shape && weights->ne[2] == 256 && ggml_is_contiguous(weights) &&
+-           activations->type == GGML_TYPE_F32 && ids->ne[0] == 8 && ids->ne[1] > 8 && ids->ne[1] <= 32;
++           activations->type == GGML_TYPE_F32 && ids->ne[0] == 8 && ids->ne[1] > 8 && ids->ne[1] <= 40;
+ }
+ 
+ static void ggml_vk_mul_mat_vec_id_q_f16(ggml_backend_vk_context * ctx, vk_context& subctx, const struct ggml_cgraph * cgraph, int node_idx) {
+@@ -9449,7 +9464,7 @@
+     const uint32_t routed_groups_y = (uint32_t)(batch_routed ? nei0 * nei1 : nei0);
+     const uint32_t dispatches = batch_routed ? 1 : (uint32_t)nei1;
+     if (wide_matvec && batch_routed) {
+-        static std::array<std::atomic<bool>, 33> reported {};
++        static std::array<std::atomic<bool>, 41> reported {};
+         if (!reported[nei1].exchange(true, std::memory_order_relaxed)) {
+             std::fprintf(stderr, "Qwen4 lab: wide expert matvec batch=%u\n", (unsigned) nei1);
+         }
+@@ -11230,6 +11245,9 @@
+                 case 128: si = 3; break;
+                 default: return nullptr;
+             }
++            if (dst->src[5]->type == GGML_TYPE_F16) {
++                return ctx->device->pipeline_qwen_gdn_f16[kda];
++            }
+             return ctx->device->pipeline_gated_delta_net[si][kda][rep];
+         }
+         return nullptr;
+@@ -12476,6 +12494,20 @@
+         : (use_cm ? cm
+                    : ggml_vk_op_get_pipeline(ctx, dst->src[0], dst->src[1], dst->src[2], dst, dst->op));
+     GGML_ASSERT(pipeline != nullptr);
++    if (dst->src[5]->type == GGML_TYPE_F16) {
++        if (ggml_get_op_params_i32(dst, 3) == 1) {
++            static const bool store_logged = [] {
++                std::fprintf(stderr, "Qwen4 lab: recurrent FP16 state written directly by Vulkan\n");
++                return true;
++            }();
++            (void) store_logged;
++        }
++        static const bool logged = [] {
++            std::fprintf(stderr, "Qwen4 lab: recurrent FP16 state read directly by Vulkan\n");
++            return true;
++        }();
++        (void) logged;
++    }
+ 
+     ggml_pipeline_request_descriptor_sets(ctx, pipeline, 1);
+ 
+@@ -12532,7 +12564,8 @@
+         neq1, rq3,
+         scale,
+         K,
+-        src_pk  ? (uint32_t)ggml_get_op_params_i32(dst, 1) : 0u,
++        src_pk ? (uint32_t)ggml_get_op_params_i32(dst, 1) :
++            uint32_t(dst->src[5]->type == GGML_TYPE_F16 && ggml_get_op_params_i32(dst, 3) == 1),
+         src_pk  ? (uint32_t)ggml_get_op_params_i32(dst, 2) : 0u,
+         src_pk  ? (uint32_t)(src_pk->nb[1]  / sizeof(float)) : 0u,
+         src_pk  ? (uint32_t)(src_pk->nb[2]  / sizeof(float)) : 0u,
+@@ -18441,12 +18474,16 @@
+                 if (S_v != 16 && S_v != 32 && S_v != 64 && S_v != 128) {
+                     return false;
+                 }
+-                for (int i = 0; i < 6; i++) {
++                for (int i = 0; i < 5; i++) {
+                     if (op->src[i] == nullptr || op->src[i]->type != GGML_TYPE_F32) {
+                         return false;
+                     }
+                 }
+-                return op->type == GGML_TYPE_F32;
++                const auto * state = op->src[5];
++                return op->type == GGML_TYPE_F32 && state &&
++                    (state->type == GGML_TYPE_F32 ||
++                     (state->type == GGML_TYPE_F16 && device->pipeline_qwen_gdn_f16[0] &&
++                      S_v == 128u && op->src[2]->ne[2] == 1 && op->src[6] == nullptr));
+             }
+         case GGML_OP_SSM_SCAN:
+             {
+--- a/ggml/src/ggml.c
++++ b/ggml/src/ggml.c
+@@ -6558,7 +6558,8 @@
+     GGML_ASSERT(v->type == GGML_TYPE_F32);
+     GGML_ASSERT(g->type == GGML_TYPE_F32);
+     GGML_ASSERT(beta->type == GGML_TYPE_F32);
+-    GGML_ASSERT(state->type == GGML_TYPE_F32);
++    GGML_ASSERT(state->type == GGML_TYPE_F32 ||
++                (state->type == GGML_TYPE_F16 && q->ne[2] == 1 && state->ne[0] == 128 && K == 1 && !pend_k));
+ 
+     const int64_t S_v      = v->ne[0];
+     const int64_t H        = v->ne[1];
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -1,3 +1,5 @@
++#include <cstdio>
++#include <cstdlib>
+ #include "llama-context.h"
+ 
+ #include "ggml.h"
+@@ -2107,6 +2109,43 @@
+     std::vector<uint32_t> * counts = nullptr) {
+     if (!dst.has_data()) {
+         return;
++    }
++
++    static const bool packed_readback = std::getenv("GGML_QWEN4_PACKED_READBACK") != nullptr;
++    if (packed_readback && tensors.size() > 1 && tensors.front() && tensors.front()->view_src) {
++        auto * parent = tensors.front()->view_src;
++        const size_t rows = tensors.size();
++        const char * name = ggml_get_name(parent);
++        const bool eligible = std::strcmp(name, "qwen_lab_batched_greedy_tokens") == 0 ||
++                              std::strcmp(name, "qwen_lab_batched_greedy_score_rows") == 0;
++        if (eligible && ggml_is_contiguous(parent) && ggml_element_size(parent) == sizeof(T) &&
++            ggml_nelements(parent) == static_cast<int64_t>(rows)) {
++            bool contiguous_rows = true;
++            for (size_t i = 0; i < rows; ++i) {
++                const auto * row = tensors[i];
++                if (!row || row->view_src != parent || row->view_offs != i * sizeof(T) ||
++                    row->type != parent->type || ggml_nelements(row) != 1) {
++                    contiguous_rows = false;
++                    break;
++                }
++            }
++            auto backend = ggml_backend_sched_get_tensor_backend(sched, parent);
++            if (contiguous_rows && backend) {
++                GGML_ASSERT((row_offset + rows - 1) * stride + 1 <= dst.size);
++                ggml_backend_tensor_get_2d_async(backend, parent, dst.data + row_offset * stride,
++                                                0, sizeof(T), rows, sizeof(T), stride * sizeof(T));
++                if (counts) {
++                    GGML_ASSERT(row_offset + rows <= counts->size());
++                    std::fill_n(counts->begin() + row_offset, rows, 1);
++                }
++                static const bool logged = [] {
++                    std::fprintf(stderr, "Qwen4 lab: grouped greedy GPU readback\n");
++                    return true;
++                }();
++                (void) logged;
++                return;
++            }
++        }
+     }
+ 
+     for (size_t i = 0; i < tensors.size(); ++i) {
+--- a/src/llama-graph.cpp
++++ b/src/llama-graph.cpp
+@@ -1,3 +1,4 @@
++#include <cstring>
+ #include <cstdio>
+ #include <cstdlib>
+ #include "llama-graph.h"
+@@ -4236,7 +4237,12 @@
+         output_states = ggml_view_2d(ctx0, states, state_size, n_seqs, states->nb[1], rs_head*states->nb[1]);
+     }
+     // Keep the cache move and storage in its original precision. Gated delta-net reads F32.
+-    if (output_states->type == GGML_TYPE_F16) {
++    static const bool direct_gdn_state = std::getenv("GGML_QWEN4_DIRECT_F16_GDN") != nullptr;
++    const auto * backing = output_states->view_src ? output_states->view_src : output_states;
++    const bool direct_state = direct_gdn_state && model.arch == LLM_ARCH_QWEN4EXP && ubatch.n_seq_tokens == 1 &&
++        from_cache && !get_state_rows && backing->buffer &&
++        std::strncmp(ggml_backend_buffer_name(backing->buffer), "Vulkan", 6) == 0;
++    if (output_states->type == GGML_TYPE_F16 && !direct_state) {
+         output_states = ggml_cast(ctx0, output_states, GGML_TYPE_F32);
+     }
+     ggml_build_forward_expand(gf, output_states);
+@@ -4771,6 +4777,8 @@
+     ggml_tensor * values = nullptr;
+     std::vector<llama_token> masked;
+     std::vector<float> negative;
++    const bool retain = std::getenv("GGML_QWEN4_CACHE_MASK") != nullptr;
++    bool uploaded = false;
+ 
+     llm_graph_input_shared_greedy_mask(ggml_context * ctx, std::vector<llama_token> tokens)
+         : masked(std::move(tokens)), negative(masked.size(), -INFINITY) {
+@@ -4778,11 +4786,25 @@
+         values = ggml_new_tensor_2d(ctx, GGML_TYPE_F32, 1, masked.size());
+         ggml_set_input(indices);
+         ggml_set_input(values);
++        if (retain) {
++            // Keep their allocations live for the entire graph, including across graph reuse.
++            ggml_set_output(indices);
++            ggml_set_output(values);
++        }
+     }
+ 
+     void set_input(const llama_ubatch *) override {
++        if (retain && uploaded) {
++            static const bool logged = [] {
++                std::fprintf(stderr, "Qwen4 lab: reused immutable greedy mask inputs\n");
++                return true;
++            }();
++            (void) logged;
++            return;
++        }
+         ggml_backend_tensor_set(indices, masked.data(), 0, ggml_nbytes(indices));
+         ggml_backend_tensor_set(values, negative.data(), 0, ggml_nbytes(values));
++        uploaded = true;
+     }
+ 
+     // The graph-result key already compares the sampler objects and output row mapping.
+@@ -4856,7 +4878,9 @@
+         ggml_set_name(selected, "qwen_lab_batched_greedy_tokens");
+         auto * rows = ggml_view_3d(ctx0, logits, 1, vocab, n_rows, logits->nb[0], logits->nb[1], 0);
+         auto * ids = ggml_reshape_2d(ctx0, selected, 1, n_rows);
+-        auto * scores = ggml_reshape_1d(ctx0, ggml_get_rows(ctx0, rows, ids), n_rows);
++        auto * score_rows = ggml_get_rows(ctx0, rows, ids);
++        ggml_set_name(score_rows, "qwen_lab_batched_greedy_score_rows");
++        auto * scores = ggml_reshape_1d(ctx0, score_rows, n_rows);
+         ggml_set_name(scores, "qwen_lab_batched_greedy_scores");
+         res->t_sampling_all.push_back(selected);
+         res->t_sampling_all.push_back(scores);
+--- a/src/models/delta-net-base.cpp
++++ b/src/models/delta-net-base.cpp
+@@ -1,3 +1,4 @@
++#include <cstdlib>
+ #include "models.h"
+ 
+ #include "llama-impl.h"
+@@ -310,6 +311,16 @@
+     cb(output, "attn_output", il);
+     cb(new_state, "new_state", il);
+ 
++    // Single-token Vulkan GDN can update the same resident F16 row after reading it.
++    static const bool direct_store = std::getenv("GGML_QWEN4_DIRECT_F16_STORE") != nullptr;
++    const size_t state_offset = kv_head * hparams.n_embd_s() * ggml_element_size(ssm_states_all);
++    if (direct_store && s->type == GGML_TYPE_F16 && s->view_src == ssm_states_all &&
++        s->view_offs == state_offset && output->view_src && output->view_src->op == GGML_OP_GATED_DELTA_NET) {
++        output->view_src->op_params[3] = 1; // Vulkan direct state writeback.
++        ggml_build_forward_expand(gf, output);
++        return output;
++    }
++
+     ggml_build_forward_expand(gf,
+             ggml_cpy(ctx0, new_state,
+                 ggml_view_2d(ctx0, ssm_states_all, hparams.n_embd_s(), n_seqs, ssm_states_all->nb[1],

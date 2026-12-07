@@ -1,0 +1,7 @@
+Qwen4 lab: recurrent FP16 state read directly by Vulkan
+slots=1 kda=0: OK exact=528384/528384 nmse=0 max_abs=0
+slots=1 kda=1: OK exact=528384/528384 nmse=0 max_abs=0
+slots=32 kda=0: OK exact=16908288/16908288 nmse=0 max_abs=0
+slots=32 kda=1: OK exact=16908288/16908288 nmse=0 max_abs=0
+slots=36 kda=0: OK exact=19021824/19021824 nmse=0 max_abs=0
+slots=36 kda=1: OK exact=19021824/19021824 nmse=0 max_abs=0
